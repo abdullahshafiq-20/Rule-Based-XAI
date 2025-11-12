@@ -1,0 +1,4761 @@
+{
+  "universities": [
+    {
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "name": "MIT",
+      "code": "UNI001",
+      "location": "Boston"
+    }
+  ],
+  "departments": [
+    {
+      "dept_id": "1a895b5f-24b1-440a-966f-fb47bbf8aee1",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "name": "Computer Science",
+      "code": "COSC"
+    },
+    {
+      "dept_id": "e55cf7af-8128-462a-a6cf-029d9dafd88d",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "name": "Software Engineering",
+      "code": "SOEN"
+    },
+    {
+      "dept_id": "9e355b8d-8144-4ecc-890b-04009052ae1d",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "name": "Data Science",
+      "code": "DASC"
+    },
+    {
+      "dept_id": "ed9455f7-8893-495f-91c5-2f953445e204",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "name": "Information Technology",
+      "code": "INTE"
+    },
+    {
+      "dept_id": "94bc423e-b1c1-4556-8bc4-2776feda9463",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "name": "Business Analytics",
+      "code": "BUAN"
+    }
+  ],
+  "students": [
+    {
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "dept_id": "1a895b5f-24b1-440a-966f-fb47bbf8aee1",
+      "name": "Student 1",
+      "email": "student1@university.edu",
+      "batch": 2024,
+      "semester": 5,
+      "cgpa": 3.68,
+      "graduation_year": 2025,
+      "is_verified": true,
+      "is_profile_complete": true,
+      "account_status": "Active"
+    },
+    {
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "dept_id": "1a895b5f-24b1-440a-966f-fb47bbf8aee1",
+      "name": "Student 2",
+      "email": "student2@university.edu",
+      "batch": 2024,
+      "semester": 7,
+      "cgpa": 3.41,
+      "graduation_year": 2025,
+      "is_verified": true,
+      "is_profile_complete": true,
+      "account_status": "Active"
+    },
+    {
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "dept_id": "1a895b5f-24b1-440a-966f-fb47bbf8aee1",
+      "name": "Student 3",
+      "email": "student3@university.edu",
+      "batch": 2021,
+      "semester": 5,
+      "cgpa": 2.76,
+      "graduation_year": 2025,
+      "is_verified": true,
+      "is_profile_complete": true,
+      "account_status": "Active"
+    },
+    {
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "dept_id": "1a895b5f-24b1-440a-966f-fb47bbf8aee1",
+      "name": "Student 1",
+      "email": "student1@university.edu",
+      "batch": 2021,
+      "semester": 6,
+      "cgpa": 3.6,
+      "graduation_year": 2025,
+      "is_verified": true,
+      "is_profile_complete": true,
+      "account_status": "Active"
+    },
+    {
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "dept_id": "1a895b5f-24b1-440a-966f-fb47bbf8aee1",
+      "name": "Student 2",
+      "email": "student2@university.edu",
+      "batch": 2023,
+      "semester": 8,
+      "cgpa": 3.47,
+      "graduation_year": 2025,
+      "is_verified": true,
+      "is_profile_complete": true,
+      "account_status": "Active"
+    },
+    {
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "dept_id": "1a895b5f-24b1-440a-966f-fb47bbf8aee1",
+      "name": "Student 3",
+      "email": "student3@university.edu",
+      "batch": 2021,
+      "semester": 5,
+      "cgpa": 2.88,
+      "graduation_year": 2025,
+      "is_verified": true,
+      "is_profile_complete": true,
+      "account_status": "Active"
+    },
+    {
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "dept_id": "1a895b5f-24b1-440a-966f-fb47bbf8aee1",
+      "name": "Student 4",
+      "email": "student4@university.edu",
+      "batch": 2021,
+      "semester": 8,
+      "cgpa": 3.6,
+      "graduation_year": 2025,
+      "is_verified": true,
+      "is_profile_complete": true,
+      "account_status": "Active"
+    },
+    {
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "dept_id": "1a895b5f-24b1-440a-966f-fb47bbf8aee1",
+      "name": "Student 1",
+      "email": "student1@university.edu",
+      "batch": 2021,
+      "semester": 5,
+      "cgpa": 3.81,
+      "graduation_year": 2025,
+      "is_verified": true,
+      "is_profile_complete": true,
+      "account_status": "Active"
+    },
+    {
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "dept_id": "1a895b5f-24b1-440a-966f-fb47bbf8aee1",
+      "name": "Student 2",
+      "email": "student2@university.edu",
+      "batch": 2023,
+      "semester": 7,
+      "cgpa": 3.28,
+      "graduation_year": 2025,
+      "is_verified": true,
+      "is_profile_complete": true,
+      "account_status": "Active"
+    },
+    {
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "university_id": "01ddce44-c5d9-4d32-bbeb-f8225f35730b",
+      "dept_id": "1a895b5f-24b1-440a-966f-fb47bbf8aee1",
+      "name": "Student 3",
+      "email": "student3@university.edu",
+      "batch": 2022,
+      "semester": 5,
+      "cgpa": 2.7,
+      "graduation_year": 2025,
+      "is_verified": true,
+      "is_profile_complete": true,
+      "account_status": "Active"
+    }
+  ],
+  "student_skills": [
+    {
+      "skill_id": "bd77d227-e27d-4923-b29b-694132be99b4",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "skill_master_id": "4ac33dc7-b223-4ee4-8b45-c44f95fe11fb",
+      "skill_name": "PyTorch",
+      "proficiency_level": "Expert",
+      "test_score": 77.32091130512683,
+      "is_verified": false,
+      "years_of_experience": 0.6338016444929078
+    },
+    {
+      "skill_id": "4ac54820-a9b2-406e-9dde-bd540f676a71",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "skill_master_id": "85b8777e-814a-4674-b27c-4d31d31649e4",
+      "skill_name": "Communication",
+      "proficiency_level": "Expert",
+      "test_score": 83.56659414662816,
+      "is_verified": true,
+      "years_of_experience": 1.7050312089649924
+    },
+    {
+      "skill_id": "6cdee428-be4e-44a9-a0e4-0aeca9fd797e",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "skill_master_id": "000de6b2-fe17-4c23-af2e-a056beda2f94",
+      "skill_name": "Flask",
+      "proficiency_level": "Advanced",
+      "test_score": 85.50500459629697,
+      "is_verified": true,
+      "years_of_experience": 1.3447877250993945
+    },
+    {
+      "skill_id": "9cc7fff3-a3b5-4772-a3f1-cb28b9286e91",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "skill_master_id": "a630b023-b9bb-48e9-93c3-2586941dc30b",
+      "skill_name": "Git",
+      "proficiency_level": "Advanced",
+      "test_score": 81.71102709525859,
+      "is_verified": true,
+      "years_of_experience": 1.5594894287206662
+    },
+    {
+      "skill_id": "59158715-681e-4fe0-ae7c-495368bf85c3",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "skill_master_id": "f78778b2-6bec-42ae-97df-a17888372b78",
+      "skill_name": "Azure",
+      "proficiency_level": "Expert",
+      "test_score": 83.50146662147681,
+      "is_verified": false,
+      "years_of_experience": 2.582984594760567
+    },
+    {
+      "skill_id": "f21c5e51-ff91-4c04-ae75-6209443503c0",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "skill_master_id": "029d4cd6-a352-4dc6-a065-352ed2dfbb6b",
+      "skill_name": "NoSQL",
+      "proficiency_level": "Intermediate",
+      "test_score": 42.23153273009247,
+      "is_verified": true,
+      "years_of_experience": 1.311156389654838
+    },
+    {
+      "skill_id": "482c3ef6-53a5-4d71-8ba5-9bb23daa9fed",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "skill_master_id": "a31e2fb1-54ca-4c04-a439-75313855b2c1",
+      "skill_name": "AWS",
+      "proficiency_level": "Intermediate",
+      "test_score": 61.10570074036859,
+      "is_verified": true,
+      "years_of_experience": 1.4471936637884706
+    },
+    {
+      "skill_id": "a7570b02-c761-4bc9-818d-d1172e4a61d0",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "skill_master_id": "ae9c4c59-9034-4044-b277-4e555807988c",
+      "skill_name": "C++",
+      "proficiency_level": "Expert",
+      "test_score": 74.21369537945323,
+      "is_verified": true,
+      "years_of_experience": 2.976785453249083
+    },
+    {
+      "skill_id": "13dfa5c2-9461-4762-8bc1-7a343f3fceb9",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "skill_master_id": "c9a99f79-cf70-4175-9338-cc525d9f05e0",
+      "skill_name": "Django",
+      "proficiency_level": "Intermediate",
+      "test_score": 46.37908808427546,
+      "is_verified": false,
+      "years_of_experience": 2.8240241793106504
+    },
+    {
+      "skill_id": "febabe3e-d882-49d5-8438-480887430520",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "skill_master_id": "42f5beda-5631-420b-88fe-9163aca1bf59",
+      "skill_name": "Critical Thinking",
+      "proficiency_level": "Expert",
+      "test_score": 68.00460521826756,
+      "is_verified": false,
+      "years_of_experience": 0.7154070745739209
+    },
+    {
+      "skill_id": "bb4580e7-16f4-4618-8848-f6f839014112",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "skill_master_id": "4e85e85d-c1e6-43f2-825c-69caf79a8fb5",
+      "skill_name": "Kubernetes",
+      "proficiency_level": "Expert",
+      "test_score": 61.281103819380725,
+      "is_verified": true,
+      "years_of_experience": 0.8647915724748724
+    },
+    {
+      "skill_id": "a413ff28-8c61-4b94-a732-bf521a36581b",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "skill_master_id": "e0fe4603-8ca3-42ea-80be-df7026790c6e",
+      "skill_name": "Team Leadership",
+      "proficiency_level": "Intermediate",
+      "test_score": 45.72803965716015,
+      "is_verified": false,
+      "years_of_experience": 0.6755300713076888
+    },
+    {
+      "skill_id": "6b48f251-3058-4b61-aaeb-508a271ebfa1",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "skill_master_id": "029d4cd6-a352-4dc6-a065-352ed2dfbb6b",
+      "skill_name": "NoSQL",
+      "proficiency_level": "Expert",
+      "test_score": 64.19877620181599,
+      "is_verified": true,
+      "years_of_experience": 0.8104403419751278
+    },
+    {
+      "skill_id": "627b7104-6947-447c-be3c-14edfecf3c2f",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "skill_master_id": "6d152db0-29c7-4d12-8cd2-80ff407e6c87",
+      "skill_name": "NumPy",
+      "proficiency_level": "Expert",
+      "test_score": 70.74325210036096,
+      "is_verified": false,
+      "years_of_experience": 2.490673688197095
+    },
+    {
+      "skill_id": "de9c7de3-1437-43df-af55-7c8e7a5ced5b",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "skill_master_id": "a4771d24-4e76-4fda-ae32-7d9b4aeb0883",
+      "skill_name": "Deep Learning",
+      "proficiency_level": "Expert",
+      "test_score": 90.65510205630038,
+      "is_verified": false,
+      "years_of_experience": 0.8846651814342075
+    },
+    {
+      "skill_id": "77450a49-31cf-47a1-a536-d75035ef8947",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "skill_master_id": "000de6b2-fe17-4c23-af2e-a056beda2f94",
+      "skill_name": "Flask",
+      "proficiency_level": "Expert",
+      "test_score": 82.42997538961018,
+      "is_verified": true,
+      "years_of_experience": 2.24283180721838
+    },
+    {
+      "skill_id": "72010df2-9827-468e-803a-0dbc0c11bacd",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "skill_master_id": "85b8777e-814a-4674-b27c-4d31d31649e4",
+      "skill_name": "Communication",
+      "proficiency_level": "Advanced",
+      "test_score": 88.24973557952603,
+      "is_verified": false,
+      "years_of_experience": 0.5974714330598245
+    },
+    {
+      "skill_id": "92ed0667-e2b5-42ce-abfb-f4294761e1fd",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "skill_master_id": "a4ae57d5-aa27-4296-8860-ed14d580ec4e",
+      "skill_name": "Data Visualization",
+      "proficiency_level": "Intermediate",
+      "test_score": 60.58422456224047,
+      "is_verified": false,
+      "years_of_experience": 2.852096219734695
+    },
+    {
+      "skill_id": "d6d39381-966d-46ad-a403-562936565901",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "skill_master_id": "f625c964-203e-4768-b5ad-14f7a3ac91f6",
+      "skill_name": "Jenkins",
+      "proficiency_level": "Intermediate",
+      "test_score": 40.80040639641756,
+      "is_verified": false,
+      "years_of_experience": 1.218720829552091
+    },
+    {
+      "skill_id": "6c308c89-8d2e-4c2d-b9bb-2f80d8591299",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "skill_master_id": "ae9c4c59-9034-4044-b277-4e555807988c",
+      "skill_name": "C++",
+      "proficiency_level": "Intermediate",
+      "test_score": 58.150897079210495,
+      "is_verified": false,
+      "years_of_experience": 1.8543482533448064
+    },
+    {
+      "skill_id": "4eb6e9cb-3457-420d-904c-40282d65caac",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "skill_master_id": "6e6ea925-698a-4462-aa13-678f1d88f7f2",
+      "skill_name": "Go",
+      "proficiency_level": "Expert",
+      "test_score": 77.19933333901436,
+      "is_verified": false,
+      "years_of_experience": 2.8957345816346045
+    },
+    {
+      "skill_id": "76cb66f0-62a5-4af7-9452-bd7062cbfb2b",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "skill_master_id": "035235ff-f577-4bdf-a434-53a2caa71167",
+      "skill_name": "TypeScript",
+      "proficiency_level": "Advanced",
+      "test_score": 84.79235610087571,
+      "is_verified": true,
+      "years_of_experience": 1.6414916153069883
+    },
+    {
+      "skill_id": "9fd45eb3-6f15-4606-b21b-8f37d294a3f5",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "skill_master_id": "4ac33dc7-b223-4ee4-8b45-c44f95fe11fb",
+      "skill_name": "PyTorch",
+      "proficiency_level": "Intermediate",
+      "test_score": 61.08826678331777,
+      "is_verified": false,
+      "years_of_experience": 1.4217714680091609
+    },
+    {
+      "skill_id": "983f8553-91a0-40c0-aa37-b739c7190eec",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "skill_master_id": "6d152db0-29c7-4d12-8cd2-80ff407e6c87",
+      "skill_name": "NumPy",
+      "proficiency_level": "Intermediate",
+      "test_score": 53.73161991290354,
+      "is_verified": true,
+      "years_of_experience": 1.4377353982576764
+    },
+    {
+      "skill_id": "154f8d2d-0265-489a-845c-115539f2c4a8",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "skill_master_id": "c9a99f79-cf70-4175-9338-cc525d9f05e0",
+      "skill_name": "Django",
+      "proficiency_level": "Advanced",
+      "test_score": 93.47044723347823,
+      "is_verified": false,
+      "years_of_experience": 1.4480234074565916
+    },
+    {
+      "skill_id": "50032d7f-065e-4d0c-b451-c2db7c57a726",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "skill_master_id": "f78778b2-6bec-42ae-97df-a17888372b78",
+      "skill_name": "Azure",
+      "proficiency_level": "Intermediate",
+      "test_score": 44.173657408834444,
+      "is_verified": false,
+      "years_of_experience": 1.619146784125261
+    },
+    {
+      "skill_id": "6b47a23c-13db-4244-835f-bd01d06d2ee6",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "skill_master_id": "85b8777e-814a-4674-b27c-4d31d31649e4",
+      "skill_name": "Communication",
+      "proficiency_level": "Intermediate",
+      "test_score": 57.705033975991554,
+      "is_verified": false,
+      "years_of_experience": 2.691503444484966
+    },
+    {
+      "skill_id": "bdb25ddf-cc0c-47cf-b521-8072abff1bfe",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "skill_master_id": "2a582a52-d9e1-4830-afa3-7056e8775638",
+      "skill_name": "Node.js",
+      "proficiency_level": "Expert",
+      "test_score": 67.6115656243957,
+      "is_verified": true,
+      "years_of_experience": 0.9239307017014151
+    },
+    {
+      "skill_id": "cf2bcfae-cf6b-47fd-adc2-12f6339423c0",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "skill_master_id": "e0fe4603-8ca3-42ea-80be-df7026790c6e",
+      "skill_name": "Team Leadership",
+      "proficiency_level": "Advanced",
+      "test_score": 64.626505101158,
+      "is_verified": false,
+      "years_of_experience": 1.5135546465194578
+    },
+    {
+      "skill_id": "85df4661-64b1-44b5-abaa-a3ff2cf82bea",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "skill_master_id": "243f1a30-a6e5-465c-9d5f-e390559c32e0",
+      "skill_name": "Linux",
+      "proficiency_level": "Expert",
+      "test_score": 73.68413569286706,
+      "is_verified": true,
+      "years_of_experience": 1.9191739811741912
+    },
+    {
+      "skill_id": "b1cd26a1-4437-4c08-924e-a1b1a0331d39",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "skill_master_id": "a630b023-b9bb-48e9-93c3-2586941dc30b",
+      "skill_name": "Git",
+      "proficiency_level": "Beginner",
+      "test_score": 54.35654601829853,
+      "is_verified": false,
+      "years_of_experience": 1.939498221852165
+    },
+    {
+      "skill_id": "cb01e31c-62e2-422b-8645-fc28aeac03b4",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+      "skill_name": "Python",
+      "proficiency_level": "Advanced",
+      "test_score": 60.651391621370266,
+      "is_verified": false,
+      "years_of_experience": 1.1888073258769591
+    },
+    {
+      "skill_id": "81da895d-c995-4810-b3c4-a3806c524366",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "skill_master_id": "958b4a85-ce42-4763-9341-8f095b451be9",
+      "skill_name": "R",
+      "proficiency_level": "Beginner",
+      "test_score": 48.44009739423974,
+      "is_verified": false,
+      "years_of_experience": 1.2025046813061242
+    },
+    {
+      "skill_id": "c92eef56-1d45-45ba-8049-c6c7b36ee756",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "skill_master_id": "e190c643-7c31-4830-b31b-a514777ccac2",
+      "skill_name": "Docker",
+      "proficiency_level": "Intermediate",
+      "test_score": 53.98891964262995,
+      "is_verified": true,
+      "years_of_experience": 0.9807560366075647
+    },
+    {
+      "skill_id": "3d88e68d-c715-4ebb-b6da-49f4063b5ad0",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "skill_master_id": "65c5a453-36e1-40b5-81e3-436ff9b1d9be",
+      "skill_name": "Project Management",
+      "proficiency_level": "Advanced",
+      "test_score": 65.8452507828377,
+      "is_verified": true,
+      "years_of_experience": 1.8829521440997774
+    },
+    {
+      "skill_id": "521f8d5d-988c-4fe2-b013-c4f3a65581d7",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "skill_master_id": "035235ff-f577-4bdf-a434-53a2caa71167",
+      "skill_name": "TypeScript",
+      "proficiency_level": "Beginner",
+      "test_score": 48.96097551014888,
+      "is_verified": true,
+      "years_of_experience": 1.958326052117234
+    },
+    {
+      "skill_id": "6d12ec71-6519-495b-9f8c-a4f21b3e6c06",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "skill_master_id": "2a582a52-d9e1-4830-afa3-7056e8775638",
+      "skill_name": "Node.js",
+      "proficiency_level": "Intermediate",
+      "test_score": 56.60790947186907,
+      "is_verified": true,
+      "years_of_experience": 2.1057808222114427
+    },
+    {
+      "skill_id": "8c1836fc-3dd2-4267-a82a-11276b54c283",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "skill_master_id": "035235ff-f577-4bdf-a434-53a2caa71167",
+      "skill_name": "TypeScript",
+      "proficiency_level": "Advanced",
+      "test_score": 87.99323122399792,
+      "is_verified": false,
+      "years_of_experience": 0.7995057197671349
+    },
+    {
+      "skill_id": "1854132d-dc25-46b2-b66b-934e45866247",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "skill_master_id": "dab98400-2287-4646-adb1-465c1229bffe",
+      "skill_name": "Statistical Analysis",
+      "proficiency_level": "Intermediate",
+      "test_score": 40.463358673627944,
+      "is_verified": false,
+      "years_of_experience": 1.531175584601606
+    },
+    {
+      "skill_id": "8978b87a-9bd7-4316-b457-3f39194c77b2",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "skill_master_id": "09a25c97-65af-4d9c-bd69-e6232ec51971",
+      "skill_name": "Excel",
+      "proficiency_level": "Advanced",
+      "test_score": 93.06199510629554,
+      "is_verified": false,
+      "years_of_experience": 0.9071608244676148
+    },
+    {
+      "skill_id": "4ba487d6-1f3a-48ac-90af-7bb92a2f0eb2",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "skill_master_id": "a31e2fb1-54ca-4c04-a439-75313855b2c1",
+      "skill_name": "AWS",
+      "proficiency_level": "Advanced",
+      "test_score": 78.94551987288388,
+      "is_verified": false,
+      "years_of_experience": 1.8087462810536317
+    },
+    {
+      "skill_id": "ee36ff13-e03b-498a-9844-6845e61f3cfd",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "skill_master_id": "6d152db0-29c7-4d12-8cd2-80ff407e6c87",
+      "skill_name": "NumPy",
+      "proficiency_level": "Intermediate",
+      "test_score": 61.0170626134244,
+      "is_verified": false,
+      "years_of_experience": 1.4651033668677187
+    },
+    {
+      "skill_id": "6cc91571-2ad0-411e-983b-033df05b9af2",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "skill_master_id": "029d4cd6-a352-4dc6-a065-352ed2dfbb6b",
+      "skill_name": "NoSQL",
+      "proficiency_level": "Beginner",
+      "test_score": 46.52463289010295,
+      "is_verified": false,
+      "years_of_experience": 1.5808290401886373
+    },
+    {
+      "skill_id": "875849d1-ad03-4e58-97f2-29823a324f16",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "skill_master_id": "f78778b2-6bec-42ae-97df-a17888372b78",
+      "skill_name": "Azure",
+      "proficiency_level": "Advanced",
+      "test_score": 60.857612643287496,
+      "is_verified": true,
+      "years_of_experience": 2.499727602935339
+    },
+    {
+      "skill_id": "f3221e7c-e628-400c-9722-2d29fd5b6ade",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "skill_master_id": "e66601e1-cc65-4e29-a283-ff18cd778ea3",
+      "skill_name": "TensorFlow",
+      "proficiency_level": "Beginner",
+      "test_score": 50.901660949615184,
+      "is_verified": false,
+      "years_of_experience": 2.747007268705398
+    },
+    {
+      "skill_id": "2bf82047-0a83-42eb-8722-de138c52f570",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "skill_master_id": "f625c964-203e-4768-b5ad-14f7a3ac91f6",
+      "skill_name": "Jenkins",
+      "proficiency_level": "Advanced",
+      "test_score": 63.40250356535469,
+      "is_verified": true,
+      "years_of_experience": 1.430083544104422
+    },
+    {
+      "skill_id": "0776d4a6-081a-4451-9c6f-06452dc9fa08",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "skill_master_id": "a4771d24-4e76-4fda-ae32-7d9b4aeb0883",
+      "skill_name": "Deep Learning",
+      "proficiency_level": "Beginner",
+      "test_score": 41.200225209426165,
+      "is_verified": false,
+      "years_of_experience": 2.8031749925566496
+    },
+    {
+      "skill_id": "cb1394e5-3b5c-4723-b6f2-0a7fcb669610",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "skill_master_id": "4ac33dc7-b223-4ee4-8b45-c44f95fe11fb",
+      "skill_name": "PyTorch",
+      "proficiency_level": "Advanced",
+      "test_score": 84.20169177241,
+      "is_verified": true,
+      "years_of_experience": 2.3926554113852667
+    },
+    {
+      "skill_id": "66b33e62-3e67-431f-a29d-be9d4890f6b0",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "skill_master_id": "dab98400-2287-4646-adb1-465c1229bffe",
+      "skill_name": "Statistical Analysis",
+      "proficiency_level": "Intermediate",
+      "test_score": 55.13154662735659,
+      "is_verified": true,
+      "years_of_experience": 2.897443680248765
+    },
+    {
+      "skill_id": "aa5f2549-399c-45ed-86fa-8aca1a83db72",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "skill_master_id": "42f5beda-5631-420b-88fe-9163aca1bf59",
+      "skill_name": "Critical Thinking",
+      "proficiency_level": "Intermediate",
+      "test_score": 54.649762292941574,
+      "is_verified": true,
+      "years_of_experience": 1.933728796803436
+    },
+    {
+      "skill_id": "d6984cb5-1fac-4886-b5fa-7bde036ba25b",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "skill_master_id": "a04d089d-a137-4a95-be15-a354b2d681f1",
+      "skill_name": "SQL",
+      "proficiency_level": "Advanced",
+      "test_score": 73.47581514201839,
+      "is_verified": false,
+      "years_of_experience": 0.7098988945908655
+    },
+    {
+      "skill_id": "af904bec-e2b0-48e7-bb11-2de668bdcaf5",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "skill_master_id": "a4ae57d5-aa27-4296-8860-ed14d580ec4e",
+      "skill_name": "Data Visualization",
+      "proficiency_level": "Beginner",
+      "test_score": 67.53269049198522,
+      "is_verified": false,
+      "years_of_experience": 2.8380230375760296
+    },
+    {
+      "skill_id": "79f2ab24-6abe-475e-8671-308c1b10bdab",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "skill_master_id": "f78778b2-6bec-42ae-97df-a17888372b78",
+      "skill_name": "Azure",
+      "proficiency_level": "Intermediate",
+      "test_score": 47.563656878744155,
+      "is_verified": false,
+      "years_of_experience": 2.37304710327572
+    },
+    {
+      "skill_id": "29df19af-8bbb-414e-9bb1-d1c2cd6eba80",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "skill_master_id": "65c5a453-36e1-40b5-81e3-436ff9b1d9be",
+      "skill_name": "Project Management",
+      "proficiency_level": "Intermediate",
+      "test_score": 61.97487608642429,
+      "is_verified": true,
+      "years_of_experience": 1.2200218734510249
+    },
+    {
+      "skill_id": "a064b6ad-4e0e-45a0-95f2-304890dfe447",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "skill_master_id": "1b97267e-7ab5-4865-9f26-590c17ff5afc",
+      "skill_name": "GCP",
+      "proficiency_level": "Beginner",
+      "test_score": 55.16173593890214,
+      "is_verified": false,
+      "years_of_experience": 0.5485745120163072
+    },
+    {
+      "skill_id": "6369c409-1a79-4032-a99f-0533affef882",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "skill_master_id": "2a582a52-d9e1-4830-afa3-7056e8775638",
+      "skill_name": "Node.js",
+      "proficiency_level": "Intermediate",
+      "test_score": 57.367124975564536,
+      "is_verified": false,
+      "years_of_experience": 2.4620384776166064
+    },
+    {
+      "skill_id": "b38d2d54-a524-470d-b5a4-2cd1077e10fb",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "skill_master_id": "243f1a30-a6e5-465c-9d5f-e390559c32e0",
+      "skill_name": "Linux",
+      "proficiency_level": "Advanced",
+      "test_score": 83.47161408287128,
+      "is_verified": false,
+      "years_of_experience": 0.7950522812513354
+    },
+    {
+      "skill_id": "2944893e-904b-4013-a590-df9d2005e805",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "skill_master_id": "035235ff-f577-4bdf-a434-53a2caa71167",
+      "skill_name": "TypeScript",
+      "proficiency_level": "Advanced",
+      "test_score": 91.97654777425464,
+      "is_verified": true,
+      "years_of_experience": 2.3094757517458557
+    },
+    {
+      "skill_id": "23556574-3068-4f04-9926-e2bfac78b68c",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "skill_master_id": "7677885f-0365-49ff-abc5-a2bf89792e8a",
+      "skill_name": "React",
+      "proficiency_level": "Beginner",
+      "test_score": 44.03648698194348,
+      "is_verified": true,
+      "years_of_experience": 2.295086729978184
+    },
+    {
+      "skill_id": "9b671225-9f8f-42e8-ad96-a70ba706b2d6",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "skill_master_id": "09a25c97-65af-4d9c-bd69-e6232ec51971",
+      "skill_name": "Excel",
+      "proficiency_level": "Intermediate",
+      "test_score": 62.49969214763163,
+      "is_verified": false,
+      "years_of_experience": 1.659129883113474
+    },
+    {
+      "skill_id": "a30e4d6e-b6ca-42c4-bd85-b580ba3b0691",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "skill_master_id": "fc32f0ce-839b-4d40-a66c-4d73373c41e2",
+      "skill_name": "Problem Solving",
+      "proficiency_level": "Intermediate",
+      "test_score": 66.78757818473514,
+      "is_verified": false,
+      "years_of_experience": 2.224887686357897
+    },
+    {
+      "skill_id": "3bd63132-9435-4bba-b744-3cdf24f5d5d9",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "skill_master_id": "dab98400-2287-4646-adb1-465c1229bffe",
+      "skill_name": "Statistical Analysis",
+      "proficiency_level": "Beginner",
+      "test_score": 54.457496788057234,
+      "is_verified": false,
+      "years_of_experience": 1.6628812633639931
+    },
+    {
+      "skill_id": "1aaf219e-42c8-4853-afe3-69ef61691df1",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "skill_master_id": "029d4cd6-a352-4dc6-a065-352ed2dfbb6b",
+      "skill_name": "NoSQL",
+      "proficiency_level": "Beginner",
+      "test_score": 49.446515447285215,
+      "is_verified": false,
+      "years_of_experience": 0.7843557363897242
+    },
+    {
+      "skill_id": "b2591721-0626-4913-8958-77a9806d13e7",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "skill_master_id": "f625c964-203e-4768-b5ad-14f7a3ac91f6",
+      "skill_name": "Jenkins",
+      "proficiency_level": "Intermediate",
+      "test_score": 52.05930167646007,
+      "is_verified": false,
+      "years_of_experience": 1.2125005192602885
+    },
+    {
+      "skill_id": "326bc69e-e7d4-4671-afcf-a9e1d0ae8eb5",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "skill_master_id": "65c5a453-36e1-40b5-81e3-436ff9b1d9be",
+      "skill_name": "Project Management",
+      "proficiency_level": "Beginner",
+      "test_score": 47.47210181475855,
+      "is_verified": false,
+      "years_of_experience": 2.3753630648875705
+    },
+    {
+      "skill_id": "0cb9e8e4-b11a-4298-92ee-22d6e3ef3139",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "skill_master_id": "81ee7efd-5551-4920-b8e6-a89d7e9dc5f4",
+      "skill_name": "Machine Learning",
+      "proficiency_level": "Beginner",
+      "test_score": 65.02783805056578,
+      "is_verified": true,
+      "years_of_experience": 2.835982653081622
+    },
+    {
+      "skill_id": "94dd2a82-5aa6-4d25-bad4-99c777aa1f83",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "skill_master_id": "dab98400-2287-4646-adb1-465c1229bffe",
+      "skill_name": "Statistical Analysis",
+      "proficiency_level": "Intermediate",
+      "test_score": 54.096868356430754,
+      "is_verified": true,
+      "years_of_experience": 2.5211021073743454
+    },
+    {
+      "skill_id": "eca40fb1-88db-447b-8903-6c545bbbe175",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "skill_master_id": "e66601e1-cc65-4e29-a283-ff18cd778ea3",
+      "skill_name": "TensorFlow",
+      "proficiency_level": "Beginner",
+      "test_score": 56.53973392635659,
+      "is_verified": true,
+      "years_of_experience": 2.8140566028816294
+    },
+    {
+      "skill_id": "f58d4456-9758-4fc1-9a06-f958dd7538d3",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "skill_master_id": "a4ae57d5-aa27-4296-8860-ed14d580ec4e",
+      "skill_name": "Data Visualization",
+      "proficiency_level": "Beginner",
+      "test_score": 66.27399033457823,
+      "is_verified": true,
+      "years_of_experience": 1.289400270036139
+    },
+    {
+      "skill_id": "e9ee831a-49cc-4e1a-89d6-fd7036649972",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "skill_master_id": "c9a99f79-cf70-4175-9338-cc525d9f05e0",
+      "skill_name": "Django",
+      "proficiency_level": "Intermediate",
+      "test_score": 69.59046821794085,
+      "is_verified": false,
+      "years_of_experience": 2.593324663319672
+    }
+  ],
+  "projects": [
+    {
+      "p_id": "4195d519-0d67-4e45-8162-1e7234a12493",
+      "std_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2024-04-30",
+      "end_date": "2025-07-18",
+      "github_link": "https://github.com/student0/project0",
+      "is_verified": true,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "p_id": "1ba49f90-a78c-4652-847c-051a77d2e297",
+      "std_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2024-03-16",
+      "end_date": "2025-05-23",
+      "github_link": "https://github.com/student1/project1",
+      "is_verified": true,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "p_id": "528bac3b-814b-45e7-9ac8-b43bd97c33f3",
+      "std_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "title": "Mobile Banking App",
+      "description": "Developed Mobile Banking App using modern technologies",
+      "start_date": "2025-03-29",
+      "end_date": "2025-08-31",
+      "github_link": "https://github.com/student2/project2",
+      "is_verified": false,
+      "skills": [
+        "React Native",
+        "Node.js",
+        "Security",
+        "API Development"
+      ]
+    },
+    {
+      "p_id": "2a6e32b2-186b-4838-b57e-4efcda3e2ae4",
+      "std_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "title": "Machine Learning Prediction Model",
+      "description": "Developed Machine Learning Prediction Model using modern technologies",
+      "start_date": "2025-04-14",
+      "end_date": "2025-07-03",
+      "github_link": "https://github.com/student3/project3",
+      "is_verified": false,
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "Data Visualization"
+      ]
+    },
+    {
+      "p_id": "0251b444-8188-4ff7-9e97-1f968ccc5131",
+      "std_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "title": "Real-time Chat Application",
+      "description": "Developed Real-time Chat Application using modern technologies",
+      "start_date": "2024-04-07",
+      "end_date": "2025-07-04",
+      "github_link": "https://github.com/student4/project4",
+      "is_verified": true,
+      "skills": [
+        "Node.js",
+        "WebSocket",
+        "React",
+        "MongoDB"
+      ]
+    },
+    {
+      "p_id": "67ba43cc-5995-490d-8ff7-83d28a9355cd",
+      "std_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "title": "Data Analytics Dashboard",
+      "description": "Developed Data Analytics Dashboard using modern technologies",
+      "start_date": "2025-02-09",
+      "end_date": "2025-08-29",
+      "github_link": "https://github.com/student0/project0",
+      "is_verified": true,
+      "skills": [
+        "Python",
+        "Tableau",
+        "SQL",
+        "Data Visualization"
+      ]
+    },
+    {
+      "p_id": "74b4499b-f731-4953-baa9-b3890b1b12a6",
+      "std_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2024-09-01",
+      "end_date": "2025-09-25",
+      "github_link": "https://github.com/student1/project1",
+      "is_verified": true,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "p_id": "149bd736-02b9-4280-8fca-baf96d8251d9",
+      "std_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "title": "Data Analytics Dashboard",
+      "description": "Developed Data Analytics Dashboard using modern technologies",
+      "start_date": "2025-04-30",
+      "end_date": "2025-08-22",
+      "github_link": "https://github.com/student2/project2",
+      "is_verified": true,
+      "skills": [
+        "Python",
+        "Tableau",
+        "SQL",
+        "Data Visualization"
+      ]
+    },
+    {
+      "p_id": "964c1672-0b0c-4aef-a008-e078af9d8dab",
+      "std_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "title": "Mobile Banking App",
+      "description": "Developed Mobile Banking App using modern technologies",
+      "start_date": "2024-08-10",
+      "end_date": "2025-07-18",
+      "github_link": "https://github.com/student3/project3",
+      "is_verified": true,
+      "skills": [
+        "React Native",
+        "Node.js",
+        "Security",
+        "API Development"
+      ]
+    },
+    {
+      "p_id": "c1634104-cadb-4ce2-be94-e69803f5c777",
+      "std_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2023-12-19",
+      "end_date": "2025-08-07",
+      "github_link": "https://github.com/student4/project4",
+      "is_verified": true,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "p_id": "e32cb615-c635-4b46-a344-aed2ceb12613",
+      "std_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "title": "Data Analytics Dashboard",
+      "description": "Developed Data Analytics Dashboard using modern technologies",
+      "start_date": "2023-11-27",
+      "end_date": "2025-08-07",
+      "github_link": "https://github.com/student0/project0",
+      "is_verified": true,
+      "skills": [
+        "Python",
+        "Tableau",
+        "SQL",
+        "Data Visualization"
+      ]
+    },
+    {
+      "p_id": "b5c33d7d-814c-41d6-bd70-b576f256d0f4",
+      "std_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2023-12-11",
+      "end_date": "2025-09-09",
+      "github_link": "https://github.com/student1/project1",
+      "is_verified": true,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "p_id": "5ef7b411-e1ef-46ca-9cf9-b4d559e1c32f",
+      "std_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "title": "Real-time Chat Application",
+      "description": "Developed Real-time Chat Application using modern technologies",
+      "start_date": "2024-08-06",
+      "end_date": "2025-06-20",
+      "github_link": "https://github.com/student2/project2",
+      "is_verified": false,
+      "skills": [
+        "Node.js",
+        "WebSocket",
+        "React",
+        "MongoDB"
+      ]
+    },
+    {
+      "p_id": "656aa1a2-eb89-427a-ab16-0e2edbc38a49",
+      "std_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2024-01-15",
+      "end_date": "2025-08-30",
+      "github_link": "https://github.com/student3/project3",
+      "is_verified": true,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "p_id": "4f8ba46d-c53e-4ad7-bcf9-07ea71f1f329",
+      "std_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "title": "Machine Learning Prediction Model",
+      "description": "Developed Machine Learning Prediction Model using modern technologies",
+      "start_date": "2024-03-05",
+      "end_date": "2025-08-03",
+      "github_link": "https://github.com/student4/project4",
+      "is_verified": false,
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "Data Visualization"
+      ]
+    },
+    {
+      "p_id": "c7173632-4410-4520-9cc5-95df001dbcb5",
+      "std_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "title": "Data Analytics Dashboard",
+      "description": "Developed Data Analytics Dashboard using modern technologies",
+      "start_date": "2024-07-04",
+      "end_date": "2025-08-28",
+      "github_link": "https://github.com/student0/project0",
+      "is_verified": true,
+      "skills": [
+        "Python",
+        "Tableau",
+        "SQL",
+        "Data Visualization"
+      ]
+    },
+    {
+      "p_id": "e7895078-945a-4fce-bb89-7d396f0b2385",
+      "std_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2024-03-17",
+      "end_date": "2025-07-12",
+      "github_link": "https://github.com/student1/project1",
+      "is_verified": true,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "p_id": "0fd5a884-3fe5-4dd8-b090-0289bfd95908",
+      "std_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "title": "E-commerce Platform",
+      "description": "Developed E-commerce Platform using modern technologies",
+      "start_date": "2024-02-24",
+      "end_date": "2025-09-30",
+      "github_link": "https://github.com/student2/project2",
+      "is_verified": false,
+      "skills": [
+        "Python",
+        "Django",
+        "React",
+        "PostgreSQL",
+        "AWS"
+      ]
+    },
+    {
+      "p_id": "e56be508-723e-4472-a15e-d57d560c6d30",
+      "std_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2024-04-26",
+      "end_date": "2025-08-14",
+      "github_link": "https://github.com/student0/project0",
+      "is_verified": false,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "p_id": "c9bf479c-8fe2-497f-8b8c-0d903e7c6d72",
+      "std_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "title": "Mobile Banking App",
+      "description": "Developed Mobile Banking App using modern technologies",
+      "start_date": "2025-05-04",
+      "end_date": "2025-07-03",
+      "github_link": "https://github.com/student1/project1",
+      "is_verified": false,
+      "skills": [
+        "React Native",
+        "Node.js",
+        "Security",
+        "API Development"
+      ]
+    },
+    {
+      "p_id": "72b9582f-52a1-452d-b5cc-f919984a98ce",
+      "std_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "title": "E-commerce Platform",
+      "description": "Developed E-commerce Platform using modern technologies",
+      "start_date": "2024-10-31",
+      "end_date": "2025-08-02",
+      "github_link": "https://github.com/student2/project2",
+      "is_verified": false,
+      "skills": [
+        "Python",
+        "Django",
+        "React",
+        "PostgreSQL",
+        "AWS"
+      ]
+    },
+    {
+      "p_id": "0e08c724-0822-4f29-a937-c05a5dd23b0e",
+      "std_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2024-02-17",
+      "end_date": "2025-06-03",
+      "github_link": "https://github.com/student0/project0",
+      "is_verified": true,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "p_id": "ef151b0d-6fa7-48c0-a4de-d87151d1808b",
+      "std_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "title": "Machine Learning Prediction Model",
+      "description": "Developed Machine Learning Prediction Model using modern technologies",
+      "start_date": "2024-03-18",
+      "end_date": "2025-07-14",
+      "github_link": "https://github.com/student1/project1",
+      "is_verified": false,
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "Data Visualization"
+      ]
+    },
+    {
+      "p_id": "409bbfcb-948b-40ab-aa62-833bbd633b1e",
+      "std_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "title": "Mobile Banking App",
+      "description": "Developed Mobile Banking App using modern technologies",
+      "start_date": "2024-05-09",
+      "end_date": "2025-05-23",
+      "github_link": "https://github.com/student2/project2",
+      "is_verified": false,
+      "skills": [
+        "React Native",
+        "Node.js",
+        "Security",
+        "API Development"
+      ]
+    },
+    {
+      "p_id": "0a05e9db-c755-4538-ac3d-b89d9bb94662",
+      "std_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2024-08-30",
+      "end_date": "2025-06-22",
+      "github_link": "https://github.com/student0/project0",
+      "is_verified": false,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "p_id": "dc7dbcac-6fd6-4f9d-b597-f527a5269365",
+      "std_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "title": "Real-time Chat Application",
+      "description": "Developed Real-time Chat Application using modern technologies",
+      "start_date": "2024-03-26",
+      "end_date": "2025-10-30",
+      "github_link": "https://github.com/student1/project1",
+      "is_verified": true,
+      "skills": [
+        "Node.js",
+        "WebSocket",
+        "React",
+        "MongoDB"
+      ]
+    },
+    {
+      "p_id": "5f642d42-99a5-427f-abd0-bacdd7b851e9",
+      "std_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2024-12-26",
+      "end_date": "2025-09-25",
+      "github_link": "https://github.com/student2/project2",
+      "is_verified": false,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    },
+    {
+      "p_id": "ff303a2b-e353-402f-b304-49429dd04129",
+      "std_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "title": "Mobile Banking App",
+      "description": "Developed Mobile Banking App using modern technologies",
+      "start_date": "2024-05-26",
+      "end_date": "2025-11-12",
+      "github_link": "https://github.com/student0/project0",
+      "is_verified": false,
+      "skills": [
+        "React Native",
+        "Node.js",
+        "Security",
+        "API Development"
+      ]
+    },
+    {
+      "p_id": "06267da3-d606-46d5-acca-f6b7cc5f439a",
+      "std_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "title": "Mobile Banking App",
+      "description": "Developed Mobile Banking App using modern technologies",
+      "start_date": "2024-02-03",
+      "end_date": "2025-09-02",
+      "github_link": "https://github.com/student1/project1",
+      "is_verified": true,
+      "skills": [
+        "React Native",
+        "Node.js",
+        "Security",
+        "API Development"
+      ]
+    },
+    {
+      "p_id": "0e1f8472-5ddc-49cd-b46b-d2c34087d13e",
+      "std_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "title": "E-commerce Platform",
+      "description": "Developed E-commerce Platform using modern technologies",
+      "start_date": "2025-02-01",
+      "end_date": "2025-06-09",
+      "github_link": "https://github.com/student0/project0",
+      "is_verified": true,
+      "skills": [
+        "Python",
+        "Django",
+        "React",
+        "PostgreSQL",
+        "AWS"
+      ]
+    },
+    {
+      "p_id": "2d9e9a14-4b0d-4f83-bfd4-101d452f1b70",
+      "std_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "title": "Machine Learning Prediction Model",
+      "description": "Developed Machine Learning Prediction Model using modern technologies",
+      "start_date": "2025-03-18",
+      "end_date": "2025-09-05",
+      "github_link": "https://github.com/student1/project1",
+      "is_verified": false,
+      "skills": [
+        "Python",
+        "TensorFlow",
+        "Pandas",
+        "Data Visualization"
+      ]
+    },
+    {
+      "p_id": "6ac248ed-27bf-4629-877b-bcbac13ff1b1",
+      "std_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "title": "Data Analytics Dashboard",
+      "description": "Developed Data Analytics Dashboard using modern technologies",
+      "start_date": "2024-07-03",
+      "end_date": "2025-11-08",
+      "github_link": "https://github.com/student0/project0",
+      "is_verified": true,
+      "skills": [
+        "Python",
+        "Tableau",
+        "SQL",
+        "Data Visualization"
+      ]
+    },
+    {
+      "p_id": "ece55186-2b45-4a32-835b-b86ebf72678e",
+      "std_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "title": "Cloud Infrastructure Automation",
+      "description": "Developed Cloud Infrastructure Automation using modern technologies",
+      "start_date": "2024-06-15",
+      "end_date": "2025-09-21",
+      "github_link": "https://github.com/student1/project1",
+      "is_verified": true,
+      "skills": [
+        "AWS",
+        "Terraform",
+        "Python",
+        "Docker"
+      ]
+    }
+  ],
+  "courses": [
+    {
+      "c_id": "0d7d56aa-2a7f-4f02-a7c7-facd98b1935d",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.24,
+      "grade": "B+",
+      "semester_taken": 5,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "bf62a30f-3aa8-4ce7-9b4c-a0dfe277e920",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.98,
+      "grade": "A",
+      "semester_taken": 4,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "8ceb9d11-bd1c-4d60-864e-39fdb638fd28",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.3,
+      "grade": "B+",
+      "semester_taken": 3,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "25d1b75c-543a-42af-9163-2b26f92f0ada",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.71,
+      "grade": "A",
+      "semester_taken": 4,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "d82fda12-93db-4d28-8a85-eac09be3919f",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.39,
+      "grade": "A-",
+      "semester_taken": 5,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "102dd64d-f34b-41d6-8c9b-f1f83d1a0927",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 3.26,
+      "grade": "B+",
+      "semester_taken": 1,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "1602852d-c16c-4b88-9d08-e55cdb1d8e28",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.84,
+      "grade": "A",
+      "semester_taken": 3,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "01c82054-d7c5-400d-b10d-7297f23484d4",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.24,
+      "grade": "B+",
+      "semester_taken": 3,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "a226ead9-77df-4719-9465-9db68b421edc",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.86,
+      "grade": "A",
+      "semester_taken": 4,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "c6b29d4e-38b2-49d6-92ca-330a035c49a6",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.42,
+      "grade": "A-",
+      "semester_taken": 1,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "ab017834-dd33-4f82-8893-1a2ced4fe849",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.66,
+      "grade": "A-",
+      "semester_taken": 2,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "63aefe6c-d136-4c0e-a589-db2c8fc4fc7c",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.65,
+      "grade": "A-",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "01bd7c1a-2236-42d9-9fb1-01419c7ba19c",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.85,
+      "grade": "A",
+      "semester_taken": 2,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "581a1716-4281-4479-91d0-a8173ec6f368",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.69,
+      "grade": "A-",
+      "semester_taken": 3,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "9927567a-9113-45aa-913e-bc1b20dc2687",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 3.51,
+      "grade": "A-",
+      "semester_taken": 3,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "66f65b55-daca-4420-8d16-b9198ffd28a3",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.51,
+      "grade": "A-",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "f865b8b6-a09c-45e6-9f69-610886d48b37",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 3.28,
+      "grade": "B+",
+      "semester_taken": 2,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "6b00acc3-3c6a-4fa2-9e3d-dc97805aa32d",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.73,
+      "grade": "A",
+      "semester_taken": 1,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "fb16357b-c81f-4127-9e38-6794cbf8fdb7",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.26,
+      "grade": "B+",
+      "semester_taken": 3,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "0fff11e7-0dd5-4cf9-92fb-2fc7b9b006f8",
+      "s_id": "130a2ae4-ca75-4c02-ad47-7387ac6b12d3",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.32,
+      "grade": "A-",
+      "semester_taken": 2,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "836047e5-d986-4105-ab92-54a8c5b55900",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.19,
+      "grade": "B+",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "a44711a7-3d76-490f-9f93-66f50331cf06",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.22,
+      "grade": "B+",
+      "semester_taken": 1,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "82e4b6ac-b05a-4ac9-8738-415fe9213331",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 3.42,
+      "grade": "A-",
+      "semester_taken": 1,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "081a871e-e472-4073-b90c-f501052f42c9",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 3.42,
+      "grade": "A-",
+      "semester_taken": 1,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "f75efd00-e9c2-427d-8143-7aaca4f12e72",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.63,
+      "grade": "A-",
+      "semester_taken": 2,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "95c953ce-e9fd-4cec-8f7a-02266ae3a55c",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.29,
+      "grade": "B+",
+      "semester_taken": 1,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "2eb02140-f3e0-4eac-93dd-350bdb9dc27b",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.14,
+      "grade": "B+",
+      "semester_taken": 4,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "028ffe82-a10e-40f0-9b7c-7e35e3b37fd9",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.02,
+      "grade": "B+",
+      "semester_taken": 2,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "703c5657-2e61-4b91-bbe5-76af3f01c582",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.36,
+      "grade": "A-",
+      "semester_taken": 5,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "2397db72-622f-4cf4-9952-cb6ae5f39df7",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.22,
+      "grade": "B+",
+      "semester_taken": 6,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "b82c6980-c346-4d9b-9b6f-72f31a8bbf0e",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.31,
+      "grade": "A-",
+      "semester_taken": 1,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "ab410a09-e554-4838-b114-c1fc87c212e4",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.37,
+      "grade": "A-",
+      "semester_taken": 3,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "98c06b5d-bd2c-4284-a509-2c6989aaacad",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.66,
+      "grade": "A-",
+      "semester_taken": 1,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "66c0f1f6-0f24-43bd-8007-595ac6e313d4",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.28,
+      "grade": "B+",
+      "semester_taken": 4,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "c82f60bb-633e-4f1e-9e81-95ce89331622",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.08,
+      "grade": "B+",
+      "semester_taken": 4,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "6c4d0965-9d8f-4292-a1b5-3fc9a94b3f4c",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 2.93,
+      "grade": "B",
+      "semester_taken": 4,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "2a04b205-c04e-4671-8e1b-cabcebd82032",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.37,
+      "grade": "A-",
+      "semester_taken": 2,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "5c66ac6e-e746-45ac-a374-fbfd5c460ee0",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.35,
+      "grade": "A-",
+      "semester_taken": 1,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "840accf7-b03b-40df-ba4a-ea43c47c5b0f",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.18,
+      "grade": "B+",
+      "semester_taken": 7,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "93d488bf-599e-4a21-85f5-b57a6dc939ba",
+      "s_id": "cb49e583-e6a6-4c88-8717-11dc8dba992a",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.12,
+      "grade": "B+",
+      "semester_taken": 2,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "2ef1e65d-1a89-4a7b-8a2d-a462b18fdd4f",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 2.59,
+      "grade": "B-",
+      "semester_taken": 1,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "5b7acb58-5e07-4ddf-8c51-93c33d4e7a85",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 2.36,
+      "grade": "B-",
+      "semester_taken": 2,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "ca35a0ab-91dd-4868-b884-bc183449ebcf",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 2.59,
+      "grade": "B-",
+      "semester_taken": 2,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "3745c36b-e77a-41a7-a17a-3be94918e98e",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 2.26,
+      "grade": "B-",
+      "semester_taken": 4,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "3aa57319-ac45-4de9-b712-60260d5796fd",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 2.49,
+      "grade": "B-",
+      "semester_taken": 5,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "b45d19d1-074a-495f-a8cb-7b57ed7fe8f6",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 2.76,
+      "grade": "B",
+      "semester_taken": 2,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "af1a8be9-6150-403f-8d0e-ec5b2b6d0e7e",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Data Structures",
+      "course_code": "CS201",
+      "credit_hours": 3,
+      "gpa": 2.4,
+      "grade": "B-",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "6fc40843-aaa2-4193-9964-d368ff2d1d74",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 2.41,
+      "grade": "B-",
+      "semester_taken": 2,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "112919af-e57e-4aed-8125-60896dd5b562",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 2.48,
+      "grade": "B-",
+      "semester_taken": 5,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "ee5c3255-cec1-4c2f-b415-ba51a3804094",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 2.5,
+      "grade": "B-",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "19e437c9-58ef-4c3b-9127-6f33cedbbfac",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 2.8,
+      "grade": "B",
+      "semester_taken": 1,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "442badc6-5af2-42b7-afcd-6aef4b7133a3",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 2.33,
+      "grade": "B-",
+      "semester_taken": 4,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "00ea8500-4501-41bd-b333-618b11d12769",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 2.42,
+      "grade": "B-",
+      "semester_taken": 1,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "20ec3a7c-ea01-4075-a9ab-d9ceee991881",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 2.7,
+      "grade": "B-",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "bc43e0e3-23fb-4f7d-8216-0d851de80a68",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 2.98,
+      "grade": "B",
+      "semester_taken": 3,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "483be117-16ba-4092-8e32-997e8d0e62b8",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 2.74,
+      "grade": "B",
+      "semester_taken": 5,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "8a4caebd-371d-44cf-a941-9f51f73b918a",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Data Structures",
+      "course_code": "CS201",
+      "credit_hours": 3,
+      "gpa": 2.66,
+      "grade": "B-",
+      "semester_taken": 3,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "78bdcd0f-0edf-45b9-b0e7-247c0c17ef06",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 2.63,
+      "grade": "B-",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "257e58ab-5674-49f9-8e60-f2087e887a59",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 2.91,
+      "grade": "B",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "f2d4160e-aebe-47e0-9fff-2d6b93ddeda6",
+      "s_id": "423a231c-157c-48ee-b85b-3f68b3133036",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 2.39,
+      "grade": "B-",
+      "semester_taken": 2,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "c2d51804-220a-4a41-b264-a7fe33dc86f9",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.6,
+      "grade": "A-",
+      "semester_taken": 3,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "613d854b-3685-4505-be52-d5f53d82663c",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.16,
+      "grade": "B+",
+      "semester_taken": 4,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "085df799-4c97-4123-b8a9-5394a71b775c",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.19,
+      "grade": "B+",
+      "semester_taken": 4,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "2feadce2-baeb-4252-ae13-acf0abfcc6d9",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.63,
+      "grade": "A-",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "a8be64c2-84df-48d2-95d6-99bc23e194b4",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 3.27,
+      "grade": "B+",
+      "semester_taken": 5,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "b04d99a0-5a6b-40e7-a781-9989bf5dc411",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.39,
+      "grade": "A-",
+      "semester_taken": 2,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "a37e6029-9aea-4cb3-82c6-b8e20f7ec2eb",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.81,
+      "grade": "A",
+      "semester_taken": 3,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "8ede245f-78ff-4fb1-90bd-0190ae4441c9",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.47,
+      "grade": "A-",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "32135c4b-4c1e-406a-ada8-af6e729e1a0f",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.71,
+      "grade": "A",
+      "semester_taken": 1,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "09ceb407-e5c2-4b70-8768-954941326704",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.14,
+      "grade": "B+",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "167c637a-1c37-43cf-a2f5-b795896f2488",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.39,
+      "grade": "A-",
+      "semester_taken": 6,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "9a8ecd2e-34bd-4c29-b8a1-140e3c4ec534",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 3.31,
+      "grade": "A-",
+      "semester_taken": 6,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "e7e3822a-3bc5-42a0-a560-307f94794a6c",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.32,
+      "grade": "A-",
+      "semester_taken": 6,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "04abc0f4-d945-4307-9e18-7c8036ce5bff",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.17,
+      "grade": "B+",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "eb589c08-5c72-490e-97dd-6448cc5ffd9e",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.29,
+      "grade": "B+",
+      "semester_taken": 1,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "0ef92ccd-39ad-4b0f-8677-f6feda9c976d",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.23,
+      "grade": "B+",
+      "semester_taken": 4,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "4769d98e-a4c0-47ee-b541-c91c72393ffd",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.66,
+      "grade": "A-",
+      "semester_taken": 3,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "324562d9-e640-46a6-b7f3-02b6220674e4",
+      "s_id": "41f5d9ce-adeb-40f0-9526-0dabeb18dc83",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 3.49,
+      "grade": "A-",
+      "semester_taken": 4,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "9a8aa1ea-044e-4416-99ef-472888f7e67a",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 3.28,
+      "grade": "B+",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "665dd12c-045f-44c1-8b4c-c89b5eb64d12",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.1,
+      "grade": "B+",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "486da835-91dc-4881-b6e5-875978cb1263",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.26,
+      "grade": "B+",
+      "semester_taken": 1,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "7a967720-b114-40e7-9216-3f176671ca6b",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.74,
+      "grade": "A",
+      "semester_taken": 8,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "c57ef679-8583-437b-abba-8e82a98630f7",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 3.72,
+      "grade": "A",
+      "semester_taken": 4,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "68eac7dd-367a-4aa0-b053-165a6a014f4b",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.51,
+      "grade": "A-",
+      "semester_taken": 8,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "9932a4f7-9fd1-4bbb-80e8-da446813e0c7",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.32,
+      "grade": "A-",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "66fb0ba8-4dfe-4667-8db9-8950e9e2fc96",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 3.48,
+      "grade": "A-",
+      "semester_taken": 8,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "1284db0e-393a-40a7-bdb5-1fa1b5c64e49",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.68,
+      "grade": "A-",
+      "semester_taken": 6,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "502b2259-cb0d-44fc-bc56-77892d3c5271",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Data Structures",
+      "course_code": "CS201",
+      "credit_hours": 3,
+      "gpa": 3.53,
+      "grade": "A-",
+      "semester_taken": 6,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "d38c024d-ec12-49fb-9210-44fcdc5e8dc3",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 2.99,
+      "grade": "B",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "ba75b040-63be-4e07-8ae0-8daf0be5cdf6",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 2.97,
+      "grade": "B",
+      "semester_taken": 2,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "0e8911a1-5ac9-4bc0-a44a-8c317436268f",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.01,
+      "grade": "B+",
+      "semester_taken": 3,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "5399f098-5cdc-4c9b-a173-0779c2f1331a",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Data Structures",
+      "course_code": "CS201",
+      "credit_hours": 3,
+      "gpa": 3.57,
+      "grade": "A-",
+      "semester_taken": 2,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "f61add1b-3885-4abb-bfeb-b18f8f202af2",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.32,
+      "grade": "A-",
+      "semester_taken": 4,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "e6a2fba4-d531-4b33-a7eb-83c92cbd886f",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.51,
+      "grade": "A-",
+      "semester_taken": 1,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "4d4b43d4-fe9e-4b91-a00c-1ee30972ea04",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.11,
+      "grade": "B+",
+      "semester_taken": 6,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "953713ce-786a-4325-ad34-e0e5f5e9c072",
+      "s_id": "a01e6daf-e2f1-4496-9f47-b53af107cce6",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.7,
+      "grade": "A",
+      "semester_taken": 6,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "e19ba4fd-2e20-4451-81a7-7afb1257afff",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 2.9,
+      "grade": "B",
+      "semester_taken": 5,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "ff188252-8f8e-4a1c-9a01-f0603ed5a747",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.04,
+      "grade": "B+",
+      "semester_taken": 2,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "900f5cc2-f10e-4f02-90dc-8402096fa64b",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 2.85,
+      "grade": "B",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "21cc0865-ad92-444f-b313-c8582cbcfac6",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 2.51,
+      "grade": "B-",
+      "semester_taken": 2,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "2407b724-e7a4-41b2-a7bb-7a0a1d11ba6c",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 2.48,
+      "grade": "B-",
+      "semester_taken": 2,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "4eb28aa4-227d-4158-8ac7-ce0d5e07a8ad",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 2.75,
+      "grade": "B",
+      "semester_taken": 1,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "9a31a459-9d56-4831-ad6d-060e97369759",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.12,
+      "grade": "B+",
+      "semester_taken": 3,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "f355eac8-01f7-4fbf-9b59-6e40ad982a34",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 2.44,
+      "grade": "B-",
+      "semester_taken": 1,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "55c6f1bd-fade-4843-9e01-c9ad60591b96",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 2.85,
+      "grade": "B",
+      "semester_taken": 5,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "aa6c417b-5aa0-49d7-906e-74fe5f63cdf1",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 2.65,
+      "grade": "B-",
+      "semester_taken": 4,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "a1995f94-7338-45f9-946a-e6f0e2c66206",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 2.87,
+      "grade": "B",
+      "semester_taken": 2,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "7ae14b86-8d00-4db8-8186-6907803350d6",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.02,
+      "grade": "B+",
+      "semester_taken": 4,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "dbea698e-cece-4def-a511-51f90ef337a3",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 2.73,
+      "grade": "B",
+      "semester_taken": 1,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "3771c6fb-e3a7-4fda-b211-ea5e32cddb08",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 2.67,
+      "grade": "B-",
+      "semester_taken": 1,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "372c560f-eaab-49ee-a8ec-e9a905b43a31",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.12,
+      "grade": "B+",
+      "semester_taken": 3,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "76b326a0-0984-4347-a3cf-46b91e963472",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 2.82,
+      "grade": "B",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "b1959548-f0f3-4b7a-a2ef-744a0a28f605",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.06,
+      "grade": "B+",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "81adef18-35ee-457a-bae3-ef56f35486c7",
+      "s_id": "433ae809-26a9-4b6e-81db-bb43f9253d70",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 2.65,
+      "grade": "B-",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "7945ec28-45e8-4fc5-8da9-ab89b0725a8f",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.35,
+      "grade": "A-",
+      "semester_taken": 6,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "853356d5-db03-4e7d-98be-4971adcb8246",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.36,
+      "grade": "A-",
+      "semester_taken": 4,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "7b2c5440-a9c2-4ea0-8fa3-c5ec99241826",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 3.65,
+      "grade": "A-",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "e39f62cb-3372-40f5-9643-51ce6263dacc",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.82,
+      "grade": "A",
+      "semester_taken": 1,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "6bd83e80-0419-43ad-a015-2f25c8f5900c",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Data Structures",
+      "course_code": "CS201",
+      "credit_hours": 3,
+      "gpa": 3.66,
+      "grade": "A-",
+      "semester_taken": 3,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "1180c45a-3243-4871-b86d-61730bf52cd9",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.38,
+      "grade": "A-",
+      "semester_taken": 1,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "4442d998-bbac-4feb-9c65-5b17423030e7",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Data Structures",
+      "course_code": "CS201",
+      "credit_hours": 3,
+      "gpa": 3.88,
+      "grade": "A",
+      "semester_taken": 6,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "be56f280-64c7-449f-81f3-715cf66af35f",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.33,
+      "grade": "A-",
+      "semester_taken": 4,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "a7826718-37ad-46ba-a63b-5f11f80255c7",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.15,
+      "grade": "B+",
+      "semester_taken": 3,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "c4e813cc-1f0c-4c37-93a5-93c12da6c920",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.77,
+      "grade": "A",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "7eb64d94-3b76-40dc-ab52-852a1e312d34",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.87,
+      "grade": "A",
+      "semester_taken": 5,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "4eaba636-88c0-4e33-9f8f-6993c0ff6a44",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.66,
+      "grade": "A-",
+      "semester_taken": 7,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "9184acb3-7cf3-4630-9775-9468c59a0d8f",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.67,
+      "grade": "A-",
+      "semester_taken": 6,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "ef5d60fa-4ab2-455d-a1ce-6959c1304ed9",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.16,
+      "grade": "B+",
+      "semester_taken": 2,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "3686b108-4436-4c66-a2d8-28858407cd5a",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.18,
+      "grade": "B+",
+      "semester_taken": 4,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "bd47ee3c-58b4-4655-83f8-be53d1f3756b",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.32,
+      "grade": "A-",
+      "semester_taken": 8,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "cf7f018b-0016-4470-93ae-341a39f99072",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 3.66,
+      "grade": "A-",
+      "semester_taken": 2,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "55b4e512-702d-402d-bc65-b561062bee8d",
+      "s_id": "b43d4687-32ff-4054-bba5-2add2e5dbb5f",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 3.85,
+      "grade": "A",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "6c254617-e4b8-4fff-ac1a-284e67980210",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.6,
+      "grade": "A-",
+      "semester_taken": 3,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "ffc5d00a-199f-4026-9cb4-365b2ae8ac77",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.65,
+      "grade": "A-",
+      "semester_taken": 4,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "18428dcf-0497-4043-81e8-6d8ed3d3aa1f",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.87,
+      "grade": "A",
+      "semester_taken": 2,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "1fb0e3d1-5837-4101-a689-9f2869518754",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.91,
+      "grade": "A",
+      "semester_taken": 3,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "172e7d11-fc69-451d-a917-2b7796679aa7",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Data Structures",
+      "course_code": "CS201",
+      "credit_hours": 3,
+      "gpa": 3.7,
+      "grade": "A",
+      "semester_taken": 3,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "5c7a7333-8ab7-4e2d-aca4-d1b8f31e5d30",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.81,
+      "grade": "A",
+      "semester_taken": 5,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "c9884c5a-f510-408c-8cbc-7dead9203696",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 3.57,
+      "grade": "A-",
+      "semester_taken": 1,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "7c130849-4740-47c9-ab5e-ad7158dcdfe5",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.9,
+      "grade": "A",
+      "semester_taken": 2,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "a06c7a8a-3aea-43f3-8ac8-cd7e91110070",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 3.81,
+      "grade": "A",
+      "semester_taken": 1,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "f6c12bdc-f6d1-42c7-8cea-5b160264b4ca",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 3.42,
+      "grade": "A-",
+      "semester_taken": 4,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "e2b95d5d-e879-4191-9ad8-a6ae5deccfb4",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.31,
+      "grade": "A-",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "04ece333-8839-42a7-a03d-f7b0fc24a482",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.47,
+      "grade": "A-",
+      "semester_taken": 3,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "52e88ed0-3f32-4509-a370-f891e05a0c46",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Data Structures",
+      "course_code": "CS201",
+      "credit_hours": 3,
+      "gpa": 3.47,
+      "grade": "A-",
+      "semester_taken": 2,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "c7e29925-c99d-47ff-b307-a6e5016dd9ae",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.32,
+      "grade": "A-",
+      "semester_taken": 2,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "173d580e-fe1d-4ab3-85c2-c90b1cf7bc11",
+      "s_id": "c0813ccc-4aff-4773-8272-6de4f8b0dfcb",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.92,
+      "grade": "A",
+      "semester_taken": 5,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "1a7169c6-e0e4-45f1-a12f-9809e8c22dad",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Data Structures",
+      "course_code": "CS201",
+      "credit_hours": 3,
+      "gpa": 3.32,
+      "grade": "A-",
+      "semester_taken": 4,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "1aa8f6e8-ea91-4b53-af97-4ec26bf70978",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.1,
+      "grade": "B+",
+      "semester_taken": 2,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "6a548a41-16dd-42c8-af32-d8608d9ee625",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.12,
+      "grade": "B+",
+      "semester_taken": 6,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "b81cef9a-a252-42b0-b33a-cf89370aa699",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.26,
+      "grade": "B+",
+      "semester_taken": 1,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "a5010415-c69b-45ef-b89f-fc5b54822fd6",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 3.47,
+      "grade": "A-",
+      "semester_taken": 1,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "9954daf1-faa3-45d3-8f86-dd27ab82d009",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Software Engineering",
+      "course_code": "CS402",
+      "credit_hours": 4,
+      "gpa": 2.88,
+      "grade": "B",
+      "semester_taken": 1,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "0e0fac65-23a6-46de-bca4-8910869d9b8f",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 2.98,
+      "grade": "B",
+      "semester_taken": 7,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "1caa2bdb-3846-4816-a000-a1323c63857c",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.37,
+      "grade": "A-",
+      "semester_taken": 5,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "a8849064-e165-4c41-959c-6ce253a93d4c",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 3.09,
+      "grade": "B+",
+      "semester_taken": 4,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "c3c6f919-cd8c-409b-9b83-176419207056",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.19,
+      "grade": "B+",
+      "semester_taken": 5,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "aa54ea2c-693b-4eeb-b570-395f80d0c197",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 2.88,
+      "grade": "B",
+      "semester_taken": 1,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "bfd26d1f-98ab-4a21-9434-7c2e63cb9c04",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 3.34,
+      "grade": "A-",
+      "semester_taken": 3,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "095481e0-06c5-40a5-ae6e-9a493f7c31ae",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Database Systems",
+      "course_code": "CS401",
+      "credit_hours": 4,
+      "gpa": 3.07,
+      "grade": "B+",
+      "semester_taken": 7,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "32d80510-cb2f-4536-bf8c-7e55e7f290cf",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 3.21,
+      "grade": "B+",
+      "semester_taken": 3,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "ed9fee09-8051-47e1-a2bc-e53e2b131f0e",
+      "s_id": "4136be3f-1974-47cc-bc1f-67d375c4a357",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 3.07,
+      "grade": "B+",
+      "semester_taken": 1,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "84ab8d1d-c79e-46e9-acd2-4b3527767503",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 2.51,
+      "grade": "B-",
+      "semester_taken": 4,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "3279c4c3-e478-456c-8f16-8255daa2cfeb",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 2.47,
+      "grade": "B-",
+      "semester_taken": 1,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "c7b20c28-2091-4bfc-afc8-3d4eaa2e10fc",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 2.22,
+      "grade": "B-",
+      "semester_taken": 4,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "b55deeb0-13c8-4904-8b30-fae207e74739",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 2.3,
+      "grade": "B-",
+      "semester_taken": 1,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "d0fe8cee-9c1b-459c-bdf5-4fa8700f2be6",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Machine Learning",
+      "course_code": "CS501",
+      "credit_hours": 3,
+      "gpa": 2.56,
+      "grade": "B-",
+      "semester_taken": 4,
+      "year_taken": 2024,
+      "is_verified": true
+    },
+    {
+      "c_id": "16ceb803-434a-46e6-ab74-7e10a4423c2a",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Web Development",
+      "course_code": "CS305",
+      "credit_hours": 3,
+      "gpa": 2.4,
+      "grade": "B-",
+      "semester_taken": 4,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "160467a8-72b4-48a6-9985-210ba329b411",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 2.53,
+      "grade": "B-",
+      "semester_taken": 3,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "3e435a64-72c5-4f5c-8b84-08e15a195b54",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Algorithms",
+      "course_code": "CS301",
+      "credit_hours": 3,
+      "gpa": 2.33,
+      "grade": "B-",
+      "semester_taken": 1,
+      "year_taken": 2022,
+      "is_verified": true
+    },
+    {
+      "c_id": "0571481c-e7bd-49c6-9bcb-32906d07904c",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Data Structures",
+      "course_code": "CS201",
+      "credit_hours": 3,
+      "gpa": 2.44,
+      "grade": "B-",
+      "semester_taken": 1,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "5fea9cfa-a38c-424c-91c7-33de98132238",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 2.7,
+      "grade": "B-",
+      "semester_taken": 1,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "9b055189-ac1d-4594-8dc5-3f747e7e2b0f",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Cloud Computing",
+      "course_code": "CS502",
+      "credit_hours": 3,
+      "gpa": 2.54,
+      "grade": "B-",
+      "semester_taken": 4,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "11c42a3d-0a07-4077-8cd1-e35b413b6b42",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 2.98,
+      "grade": "B",
+      "semester_taken": 4,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "962d9765-d4a0-4a23-88e9-1ee93f33194e",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Computer Networks",
+      "course_code": "CS302",
+      "credit_hours": 3,
+      "gpa": 2.93,
+      "grade": "B",
+      "semester_taken": 2,
+      "year_taken": 2023,
+      "is_verified": true
+    },
+    {
+      "c_id": "92764e26-0471-46fb-8796-ff39d0ea4a3f",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Data Science",
+      "course_code": "CS601",
+      "credit_hours": 4,
+      "gpa": 2.85,
+      "grade": "B",
+      "semester_taken": 4,
+      "year_taken": 2021,
+      "is_verified": true
+    },
+    {
+      "c_id": "033a3e31-8968-4049-982b-b232d464dd18",
+      "s_id": "c5061126-4e17-4c8c-8ff1-a5dd11af1809",
+      "course_name": "Mobile App Development",
+      "course_code": "CS403",
+      "credit_hours": 3,
+      "gpa": 2.55,
+      "grade": "B-",
+      "semester_taken": 2,
+      "year_taken": 2021,
+      "is_verified": true
+    }
+  ],
+  "skill_master": [
+    {
+      "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+      "name": "Python",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "9bb53e6f-983e-495d-8f01-27dfde8d0471",
+      "name": "JavaScript",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "1aa7c708-868d-4ca3-a69a-6410f0aed76a",
+      "name": "Java",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "ae9c4c59-9034-4044-b277-4e555807988c",
+      "name": "C++",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "6e6ea925-698a-4462-aa13-678f1d88f7f2",
+      "name": "Go",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "035235ff-f577-4bdf-a434-53a2caa71167",
+      "name": "TypeScript",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "a04d089d-a137-4a95-be15-a354b2d681f1",
+      "name": "SQL",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "029d4cd6-a352-4dc6-a065-352ed2dfbb6b",
+      "name": "NoSQL",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "7677885f-0365-49ff-abc5-a2bf89792e8a",
+      "name": "React",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "2a582a52-d9e1-4830-afa3-7056e8775638",
+      "name": "Node.js",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "c9a99f79-cf70-4175-9338-cc525d9f05e0",
+      "name": "Django",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "000de6b2-fe17-4c23-af2e-a056beda2f94",
+      "name": "Flask",
+      "category": "Programming"
+    },
+    {
+      "skill_master_id": "81ee7efd-5551-4920-b8e6-a89d7e9dc5f4",
+      "name": "Machine Learning",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "a4771d24-4e76-4fda-ae32-7d9b4aeb0883",
+      "name": "Deep Learning",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "a4ae57d5-aa27-4296-8860-ed14d580ec4e",
+      "name": "Data Visualization",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "dab98400-2287-4646-adb1-465c1229bffe",
+      "name": "Statistical Analysis",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "81fc3288-a680-4dae-b636-4ffad48ccf2b",
+      "name": "Pandas",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "6d152db0-29c7-4d12-8cd2-80ff407e6c87",
+      "name": "NumPy",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "e66601e1-cc65-4e29-a283-ff18cd778ea3",
+      "name": "TensorFlow",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "4ac33dc7-b223-4ee4-8b45-c44f95fe11fb",
+      "name": "PyTorch",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "d9203220-3d29-43ab-a794-6bced9865309",
+      "name": "Tableau",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "7d1796ce-4c97-4b53-9a6a-b420a9d09c45",
+      "name": "Power BI",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "09a25c97-65af-4d9c-bd69-e6232ec51971",
+      "name": "Excel",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "958b4a85-ce42-4763-9341-8f095b451be9",
+      "name": "R",
+      "category": "Data Science"
+    },
+    {
+      "skill_master_id": "a31e2fb1-54ca-4c04-a439-75313855b2c1",
+      "name": "AWS",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "skill_master_id": "f78778b2-6bec-42ae-97df-a17888372b78",
+      "name": "Azure",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "skill_master_id": "1b97267e-7ab5-4865-9f26-590c17ff5afc",
+      "name": "GCP",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "skill_master_id": "e190c643-7c31-4830-b31b-a514777ccac2",
+      "name": "Docker",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "skill_master_id": "4e85e85d-c1e6-43f2-825c-69caf79a8fb5",
+      "name": "Kubernetes",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "skill_master_id": "1c34ddcb-7ee7-45be-a653-afab518a46e4",
+      "name": "CI/CD",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "skill_master_id": "f625c964-203e-4768-b5ad-14f7a3ac91f6",
+      "name": "Jenkins",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "skill_master_id": "a630b023-b9bb-48e9-93c3-2586941dc30b",
+      "name": "Git",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "skill_master_id": "243f1a30-a6e5-465c-9d5f-e390559c32e0",
+      "name": "Linux",
+      "category": "Cloud & DevOps"
+    },
+    {
+      "skill_master_id": "85b8777e-814a-4674-b27c-4d31d31649e4",
+      "name": "Communication",
+      "category": "Soft Skills"
+    },
+    {
+      "skill_master_id": "e0fe4603-8ca3-42ea-80be-df7026790c6e",
+      "name": "Team Leadership",
+      "category": "Soft Skills"
+    },
+    {
+      "skill_master_id": "fc32f0ce-839b-4d40-a66c-4d73373c41e2",
+      "name": "Problem Solving",
+      "category": "Soft Skills"
+    },
+    {
+      "skill_master_id": "65c5a453-36e1-40b5-81e3-436ff9b1d9be",
+      "name": "Project Management",
+      "category": "Soft Skills"
+    },
+    {
+      "skill_master_id": "42f5beda-5631-420b-88fe-9163aca1bf59",
+      "name": "Critical Thinking",
+      "category": "Soft Skills"
+    }
+  ],
+  "companies": [
+    {
+      "company_id": "033366c5-2d56-425a-8802-3c487bf4d284",
+      "name": "TechCorp",
+      "industry": "Software",
+      "size": "Large",
+      "is_verified": true
+    },
+    {
+      "company_id": "6ff85c9d-a6b4-477d-b3f2-b62d34774796",
+      "name": "DataViz Inc",
+      "industry": "Analytics",
+      "size": "Medium",
+      "is_verified": true
+    },
+    {
+      "company_id": "934d87c7-cace-482e-8cc0-f5d04b738c27",
+      "name": "CloudSystems",
+      "industry": "Cloud Services",
+      "size": "Enterprise",
+      "is_verified": true
+    }
+  ],
+  "jobs": [
+    {
+      "j_id": "ce9e2aa9-70f6-41bc-b8b2-9457f1702414",
+      "company_id": "033366c5-2d56-425a-8802-3c487bf4d284",
+      "title": "Junior Software Engineer",
+      "description": "Junior Software Engineer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Remote",
+      "salary_range_min": 43150,
+      "salary_range_max": 77078,
+      "experience_required": "0-1 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.0,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "8e9ad8d9-2f47-4af0-98fc-7c2e3b321bac",
+          "j_id": "ce9e2aa9-70f6-41bc-b8b2-9457f1702414",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "1b64fb85-89eb-4038-8c61-403e97d5bd3d",
+          "j_id": "ce9e2aa9-70f6-41bc-b8b2-9457f1702414",
+          "skill_master_id": "9bb53e6f-983e-495d-8f01-27dfde8d0471",
+          "skill_name": "JavaScript",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "802f5f50-265d-45d2-b3d5-1f43d24ad3db",
+          "j_id": "ce9e2aa9-70f6-41bc-b8b2-9457f1702414",
+          "skill_master_id": "a04d089d-a137-4a95-be15-a354b2d681f1",
+          "skill_name": "SQL",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "ca62e722-3ca1-4d93-9062-f03542152f5c",
+          "j_id": "ce9e2aa9-70f6-41bc-b8b2-9457f1702414",
+          "skill_master_id": "a630b023-b9bb-48e9-93c3-2586941dc30b",
+          "skill_name": "Git",
+          "required_level": "Beginner",
+          "is_mandatory": false,
+          "weight": 1.0
+        },
+        {
+          "job_skill_id": "0975d895-6df2-4809-9859-4ec4da90ee62",
+          "j_id": "ce9e2aa9-70f6-41bc-b8b2-9457f1702414",
+          "skill_master_id": "fc32f0ce-839b-4d40-a66c-4d73373c41e2",
+          "skill_name": "Problem Solving",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "503f2e71-844a-4098-a6eb-201938e750b4",
+      "company_id": "033366c5-2d56-425a-8802-3c487bf4d284",
+      "title": "Data Scientist Intern",
+      "description": "Data Scientist Intern position requiring expertise in modern technologies",
+      "job_type": "Internship",
+      "work_mode": "Hybrid",
+      "salary_range_min": 58141,
+      "salary_range_max": 94257,
+      "experience_required": "0-1 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.2,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "a879440b-9656-48bc-bf38-fafc367b10a9",
+          "j_id": "503f2e71-844a-4098-a6eb-201938e750b4",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "0d6c9a79-8d74-490a-a5ad-31a37a165518",
+          "j_id": "503f2e71-844a-4098-a6eb-201938e750b4",
+          "skill_master_id": "81ee7efd-5551-4920-b8e6-a89d7e9dc5f4",
+          "skill_name": "Machine Learning",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "e72bcea8-2472-4e01-84d0-37293099d138",
+          "j_id": "503f2e71-844a-4098-a6eb-201938e750b4",
+          "skill_master_id": "dab98400-2287-4646-adb1-465c1229bffe",
+          "skill_name": "Statistical Analysis",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "5c3bae78-2716-48ca-86fe-39abd46f1473",
+          "j_id": "503f2e71-844a-4098-a6eb-201938e750b4",
+          "skill_master_id": "a4ae57d5-aa27-4296-8860-ed14d580ec4e",
+          "skill_name": "Data Visualization",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        },
+        {
+          "job_skill_id": "c0bf759d-7cc9-448c-91dd-927d0252f7ae",
+          "j_id": "503f2e71-844a-4098-a6eb-201938e750b4",
+          "skill_master_id": "81fc3288-a680-4dae-b636-4ffad48ccf2b",
+          "skill_name": "Pandas",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "13f56729-987b-4726-b136-0521f428e1fb",
+      "company_id": "033366c5-2d56-425a-8802-3c487bf4d284",
+      "title": "Full Stack Developer",
+      "description": "Full Stack Developer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Onsite",
+      "salary_range_min": 47301,
+      "salary_range_max": 81956,
+      "experience_required": "1-2 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.0,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "f553db6d-3abb-4f83-9348-3dd9b262711c",
+          "j_id": "13f56729-987b-4726-b136-0521f428e1fb",
+          "skill_master_id": "7677885f-0365-49ff-abc5-a2bf89792e8a",
+          "skill_name": "React",
+          "required_level": "Advanced",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "725bc34b-8989-4ea7-ba3f-02f53894e0e4",
+          "j_id": "13f56729-987b-4726-b136-0521f428e1fb",
+          "skill_master_id": "2a582a52-d9e1-4830-afa3-7056e8775638",
+          "skill_name": "Node.js",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "1468a196-e8ac-498b-8138-65ed26bdd6db",
+          "j_id": "13f56729-987b-4726-b136-0521f428e1fb",
+          "skill_master_id": "9bb53e6f-983e-495d-8f01-27dfde8d0471",
+          "skill_name": "JavaScript",
+          "required_level": "Advanced",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "f7fdae32-88a5-4f8a-aa41-829978167725",
+      "company_id": "033366c5-2d56-425a-8802-3c487bf4d284",
+      "title": "Cloud Engineer",
+      "description": "Cloud Engineer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Hybrid",
+      "salary_range_min": 56804,
+      "salary_range_max": 86193,
+      "experience_required": "0-2 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.0,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "fbc8d9ad-a69f-47a3-a494-a977fa55e0bd",
+          "j_id": "f7fdae32-88a5-4f8a-aa41-829978167725",
+          "skill_master_id": "a31e2fb1-54ca-4c04-a439-75313855b2c1",
+          "skill_name": "AWS",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "cdca5788-5dd4-4570-97d9-52985f4d348f",
+          "j_id": "f7fdae32-88a5-4f8a-aa41-829978167725",
+          "skill_master_id": "e190c643-7c31-4830-b31b-a514777ccac2",
+          "skill_name": "Docker",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "3575698f-7a12-452c-9e27-0239c481e527",
+          "j_id": "f7fdae32-88a5-4f8a-aa41-829978167725",
+          "skill_master_id": "4e85e85d-c1e6-43f2-825c-69caf79a8fb5",
+          "skill_name": "Kubernetes",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "ebbec2e0-18e4-46d0-bc3c-172b46c28d9c",
+          "j_id": "f7fdae32-88a5-4f8a-aa41-829978167725",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        },
+        {
+          "job_skill_id": "99fc8e47-0e5b-498a-b854-0967800b7f23",
+          "j_id": "f7fdae32-88a5-4f8a-aa41-829978167725",
+          "skill_master_id": "243f1a30-a6e5-465c-9d5f-e390559c32e0",
+          "skill_name": "Linux",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "997b68f6-7458-41fd-88bb-99715ed9c0d2",
+      "company_id": "033366c5-2d56-425a-8802-3c487bf4d284",
+      "title": "ML Engineer",
+      "description": "ML Engineer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Hybrid",
+      "salary_range_min": 52744,
+      "salary_range_max": 79120,
+      "experience_required": "1-3 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.3,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "c7474fa9-fff8-4ae3-a671-866887dc4242",
+          "j_id": "997b68f6-7458-41fd-88bb-99715ed9c0d2",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Advanced",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "9204a213-e951-426b-b9df-0425412fa201",
+          "j_id": "997b68f6-7458-41fd-88bb-99715ed9c0d2",
+          "skill_master_id": "e66601e1-cc65-4e29-a283-ff18cd778ea3",
+          "skill_name": "TensorFlow",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "c9928a1d-eda5-4280-9258-4184c4ae1b69",
+          "j_id": "997b68f6-7458-41fd-88bb-99715ed9c0d2",
+          "skill_master_id": "a4771d24-4e76-4fda-ae32-7d9b4aeb0883",
+          "skill_name": "Deep Learning",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "c443c66d-c76f-4df5-afbe-6dd4b2ef2b0a",
+          "j_id": "997b68f6-7458-41fd-88bb-99715ed9c0d2",
+          "skill_master_id": "81ee7efd-5551-4920-b8e6-a89d7e9dc5f4",
+          "skill_name": "Machine Learning",
+          "required_level": "Advanced",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "ebb73305-fdbb-4162-909f-1edfeecb2f5e",
+      "company_id": "6ff85c9d-a6b4-477d-b3f2-b62d34774796",
+      "title": "Junior Software Engineer",
+      "description": "Junior Software Engineer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Remote",
+      "salary_range_min": 52070,
+      "salary_range_max": 95287,
+      "experience_required": "0-1 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.0,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "69d85ec5-e095-4857-8c75-ed8331e368ed",
+          "j_id": "ebb73305-fdbb-4162-909f-1edfeecb2f5e",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "15b5370b-2633-438e-8e1c-e124a395b1f8",
+          "j_id": "ebb73305-fdbb-4162-909f-1edfeecb2f5e",
+          "skill_master_id": "9bb53e6f-983e-495d-8f01-27dfde8d0471",
+          "skill_name": "JavaScript",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "65ee6465-4494-4347-a3e1-9fa2adef901b",
+          "j_id": "ebb73305-fdbb-4162-909f-1edfeecb2f5e",
+          "skill_master_id": "a04d089d-a137-4a95-be15-a354b2d681f1",
+          "skill_name": "SQL",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "25002201-b331-4753-a877-824c5abf3548",
+          "j_id": "ebb73305-fdbb-4162-909f-1edfeecb2f5e",
+          "skill_master_id": "a630b023-b9bb-48e9-93c3-2586941dc30b",
+          "skill_name": "Git",
+          "required_level": "Beginner",
+          "is_mandatory": false,
+          "weight": 1.0
+        },
+        {
+          "job_skill_id": "50fee81f-865c-4a20-80d5-790c1bf6b61d",
+          "j_id": "ebb73305-fdbb-4162-909f-1edfeecb2f5e",
+          "skill_master_id": "fc32f0ce-839b-4d40-a66c-4d73373c41e2",
+          "skill_name": "Problem Solving",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "822d7f0d-b64d-4749-b173-4c7f8929596c",
+      "company_id": "6ff85c9d-a6b4-477d-b3f2-b62d34774796",
+      "title": "Data Scientist Intern",
+      "description": "Data Scientist Intern position requiring expertise in modern technologies",
+      "job_type": "Internship",
+      "work_mode": "Onsite",
+      "salary_range_min": 44287,
+      "salary_range_max": 81856,
+      "experience_required": "0-1 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.2,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "e1786ac5-e3af-4417-b622-f235617ede0b",
+          "j_id": "822d7f0d-b64d-4749-b173-4c7f8929596c",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "e8b6c5b4-aecc-453b-95dc-1798354aecb8",
+          "j_id": "822d7f0d-b64d-4749-b173-4c7f8929596c",
+          "skill_master_id": "81ee7efd-5551-4920-b8e6-a89d7e9dc5f4",
+          "skill_name": "Machine Learning",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "7effd382-bbe1-440a-9097-ee122ef5f93e",
+          "j_id": "822d7f0d-b64d-4749-b173-4c7f8929596c",
+          "skill_master_id": "dab98400-2287-4646-adb1-465c1229bffe",
+          "skill_name": "Statistical Analysis",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "26b5f05e-4c11-4724-97f6-2d1164d277ed",
+          "j_id": "822d7f0d-b64d-4749-b173-4c7f8929596c",
+          "skill_master_id": "a4ae57d5-aa27-4296-8860-ed14d580ec4e",
+          "skill_name": "Data Visualization",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        },
+        {
+          "job_skill_id": "62c6c599-567e-40bc-9353-603d91e73068",
+          "j_id": "822d7f0d-b64d-4749-b173-4c7f8929596c",
+          "skill_master_id": "81fc3288-a680-4dae-b636-4ffad48ccf2b",
+          "skill_name": "Pandas",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "d4241198-9dad-45af-945f-4ba60a9ab19f",
+      "company_id": "6ff85c9d-a6b4-477d-b3f2-b62d34774796",
+      "title": "Full Stack Developer",
+      "description": "Full Stack Developer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Remote",
+      "salary_range_min": 50303,
+      "salary_range_max": 90824,
+      "experience_required": "1-2 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.0,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "7f877b0f-c378-406b-a8b9-55afce2410d2",
+          "j_id": "d4241198-9dad-45af-945f-4ba60a9ab19f",
+          "skill_master_id": "7677885f-0365-49ff-abc5-a2bf89792e8a",
+          "skill_name": "React",
+          "required_level": "Advanced",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "4fa0b507-29b4-4b14-ab08-aea39433e6fd",
+          "j_id": "d4241198-9dad-45af-945f-4ba60a9ab19f",
+          "skill_master_id": "2a582a52-d9e1-4830-afa3-7056e8775638",
+          "skill_name": "Node.js",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "d2997bf2-df01-41d1-9beb-e682ccde9f04",
+          "j_id": "d4241198-9dad-45af-945f-4ba60a9ab19f",
+          "skill_master_id": "9bb53e6f-983e-495d-8f01-27dfde8d0471",
+          "skill_name": "JavaScript",
+          "required_level": "Advanced",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "6d8aab0c-9f75-4c93-bd50-9da6b5e3ef9b",
+      "company_id": "6ff85c9d-a6b4-477d-b3f2-b62d34774796",
+      "title": "Cloud Engineer",
+      "description": "Cloud Engineer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Onsite",
+      "salary_range_min": 46372,
+      "salary_range_max": 81558,
+      "experience_required": "0-2 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.0,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "c7a43a81-a346-4809-8e9d-bc59dd92a45c",
+          "j_id": "6d8aab0c-9f75-4c93-bd50-9da6b5e3ef9b",
+          "skill_master_id": "a31e2fb1-54ca-4c04-a439-75313855b2c1",
+          "skill_name": "AWS",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "fbf8337e-3aff-49d6-bc02-90972f4f9588",
+          "j_id": "6d8aab0c-9f75-4c93-bd50-9da6b5e3ef9b",
+          "skill_master_id": "e190c643-7c31-4830-b31b-a514777ccac2",
+          "skill_name": "Docker",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "f3380a36-89f1-4074-89de-664cd6331348",
+          "j_id": "6d8aab0c-9f75-4c93-bd50-9da6b5e3ef9b",
+          "skill_master_id": "4e85e85d-c1e6-43f2-825c-69caf79a8fb5",
+          "skill_name": "Kubernetes",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "f06423b1-3742-4cc0-a404-04d3776c7eaa",
+          "j_id": "6d8aab0c-9f75-4c93-bd50-9da6b5e3ef9b",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        },
+        {
+          "job_skill_id": "ab4c1129-11f6-450a-ae08-845c1014fe71",
+          "j_id": "6d8aab0c-9f75-4c93-bd50-9da6b5e3ef9b",
+          "skill_master_id": "243f1a30-a6e5-465c-9d5f-e390559c32e0",
+          "skill_name": "Linux",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "635855da-c846-4c49-9153-7c8144c0d4ae",
+      "company_id": "6ff85c9d-a6b4-477d-b3f2-b62d34774796",
+      "title": "ML Engineer",
+      "description": "ML Engineer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Hybrid",
+      "salary_range_min": 56943,
+      "salary_range_max": 74273,
+      "experience_required": "1-3 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.3,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "94e680b8-1840-4e7a-8513-c15ef5c66bb6",
+          "j_id": "635855da-c846-4c49-9153-7c8144c0d4ae",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Advanced",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "6f59f60e-d462-42e5-b4d5-7b5fb03c74d8",
+          "j_id": "635855da-c846-4c49-9153-7c8144c0d4ae",
+          "skill_master_id": "e66601e1-cc65-4e29-a283-ff18cd778ea3",
+          "skill_name": "TensorFlow",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "7caadbf4-4654-41e9-a43a-0e064f4246ab",
+          "j_id": "635855da-c846-4c49-9153-7c8144c0d4ae",
+          "skill_master_id": "a4771d24-4e76-4fda-ae32-7d9b4aeb0883",
+          "skill_name": "Deep Learning",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "86326e34-c3c5-48a7-87a2-30cfb54ae236",
+          "j_id": "635855da-c846-4c49-9153-7c8144c0d4ae",
+          "skill_master_id": "81ee7efd-5551-4920-b8e6-a89d7e9dc5f4",
+          "skill_name": "Machine Learning",
+          "required_level": "Advanced",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "3a91c41d-b6e9-4fd6-abda-0a3bd2215e03",
+      "company_id": "934d87c7-cace-482e-8cc0-f5d04b738c27",
+      "title": "Junior Software Engineer",
+      "description": "Junior Software Engineer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Remote",
+      "salary_range_min": 51766,
+      "salary_range_max": 78305,
+      "experience_required": "0-1 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.0,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "c87bd486-dc59-4f84-9de6-960a619512e8",
+          "j_id": "3a91c41d-b6e9-4fd6-abda-0a3bd2215e03",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "736448e2-2954-490e-b465-6f91e70e6947",
+          "j_id": "3a91c41d-b6e9-4fd6-abda-0a3bd2215e03",
+          "skill_master_id": "9bb53e6f-983e-495d-8f01-27dfde8d0471",
+          "skill_name": "JavaScript",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "6928c9bd-5496-4526-9665-224c21ca9555",
+          "j_id": "3a91c41d-b6e9-4fd6-abda-0a3bd2215e03",
+          "skill_master_id": "a04d089d-a137-4a95-be15-a354b2d681f1",
+          "skill_name": "SQL",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "2bc8ff4a-abd9-460e-ab62-659caf45e93e",
+          "j_id": "3a91c41d-b6e9-4fd6-abda-0a3bd2215e03",
+          "skill_master_id": "a630b023-b9bb-48e9-93c3-2586941dc30b",
+          "skill_name": "Git",
+          "required_level": "Beginner",
+          "is_mandatory": false,
+          "weight": 1.0
+        },
+        {
+          "job_skill_id": "c548cba3-c763-4bb0-9ae0-e7ffeceabd5a",
+          "j_id": "3a91c41d-b6e9-4fd6-abda-0a3bd2215e03",
+          "skill_master_id": "fc32f0ce-839b-4d40-a66c-4d73373c41e2",
+          "skill_name": "Problem Solving",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "6927e85e-e4f9-4e66-868b-b345ddccbdfd",
+      "company_id": "934d87c7-cace-482e-8cc0-f5d04b738c27",
+      "title": "Data Scientist Intern",
+      "description": "Data Scientist Intern position requiring expertise in modern technologies",
+      "job_type": "Internship",
+      "work_mode": "Onsite",
+      "salary_range_min": 56800,
+      "salary_range_max": 76362,
+      "experience_required": "0-1 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.2,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "009ae22b-a1ca-4fb7-8421-42752cc66c42",
+          "j_id": "6927e85e-e4f9-4e66-868b-b345ddccbdfd",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "52bc4355-653a-4d77-a725-3a8aa2929baf",
+          "j_id": "6927e85e-e4f9-4e66-868b-b345ddccbdfd",
+          "skill_master_id": "81ee7efd-5551-4920-b8e6-a89d7e9dc5f4",
+          "skill_name": "Machine Learning",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "5c80318e-a8ec-41b5-861b-cc540eccd2d1",
+          "j_id": "6927e85e-e4f9-4e66-868b-b345ddccbdfd",
+          "skill_master_id": "dab98400-2287-4646-adb1-465c1229bffe",
+          "skill_name": "Statistical Analysis",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "ce447682-b556-43dd-a99c-4132ed7bae79",
+          "j_id": "6927e85e-e4f9-4e66-868b-b345ddccbdfd",
+          "skill_master_id": "a4ae57d5-aa27-4296-8860-ed14d580ec4e",
+          "skill_name": "Data Visualization",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        },
+        {
+          "job_skill_id": "790320f1-b95b-437b-880d-83151a63dd77",
+          "j_id": "6927e85e-e4f9-4e66-868b-b345ddccbdfd",
+          "skill_master_id": "81fc3288-a680-4dae-b636-4ffad48ccf2b",
+          "skill_name": "Pandas",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "07c41a73-a0f6-440e-90b7-d49b7cc85f06",
+      "company_id": "934d87c7-cace-482e-8cc0-f5d04b738c27",
+      "title": "Full Stack Developer",
+      "description": "Full Stack Developer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Remote",
+      "salary_range_min": 40793,
+      "salary_range_max": 94461,
+      "experience_required": "1-2 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.0,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "30804737-2213-4989-be7b-c1d3cd32ee96",
+          "j_id": "07c41a73-a0f6-440e-90b7-d49b7cc85f06",
+          "skill_master_id": "7677885f-0365-49ff-abc5-a2bf89792e8a",
+          "skill_name": "React",
+          "required_level": "Advanced",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "c44cd071-0c04-4ee4-9acd-ab662a0bd0db",
+          "j_id": "07c41a73-a0f6-440e-90b7-d49b7cc85f06",
+          "skill_master_id": "2a582a52-d9e1-4830-afa3-7056e8775638",
+          "skill_name": "Node.js",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "5abc833e-f6a1-4f64-a753-77e20796135e",
+          "j_id": "07c41a73-a0f6-440e-90b7-d49b7cc85f06",
+          "skill_master_id": "9bb53e6f-983e-495d-8f01-27dfde8d0471",
+          "skill_name": "JavaScript",
+          "required_level": "Advanced",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "c9657cbf-8790-40af-9611-bcbeba2525ba",
+      "company_id": "934d87c7-cace-482e-8cc0-f5d04b738c27",
+      "title": "Cloud Engineer",
+      "description": "Cloud Engineer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Onsite",
+      "salary_range_min": 51721,
+      "salary_range_max": 73310,
+      "experience_required": "0-2 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.0,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "cce646a3-16e6-4841-bba1-704b4d61c008",
+          "j_id": "c9657cbf-8790-40af-9611-bcbeba2525ba",
+          "skill_master_id": "a31e2fb1-54ca-4c04-a439-75313855b2c1",
+          "skill_name": "AWS",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "b649e611-639e-4c33-b4a0-bf5d5335933d",
+          "j_id": "c9657cbf-8790-40af-9611-bcbeba2525ba",
+          "skill_master_id": "e190c643-7c31-4830-b31b-a514777ccac2",
+          "skill_name": "Docker",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "60317e98-d6a3-4f98-b5be-0ba8e7420180",
+          "j_id": "c9657cbf-8790-40af-9611-bcbeba2525ba",
+          "skill_master_id": "4e85e85d-c1e6-43f2-825c-69caf79a8fb5",
+          "skill_name": "Kubernetes",
+          "required_level": "Beginner",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "abe6d747-8dec-4adb-808b-8e586a5455ac",
+          "j_id": "c9657cbf-8790-40af-9611-bcbeba2525ba",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        },
+        {
+          "job_skill_id": "1d37c593-a289-45dc-8dc6-eba8ec02fb07",
+          "j_id": "c9657cbf-8790-40af-9611-bcbeba2525ba",
+          "skill_master_id": "243f1a30-a6e5-465c-9d5f-e390559c32e0",
+          "skill_name": "Linux",
+          "required_level": "Intermediate",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    },
+    {
+      "j_id": "217ed074-77a2-4a80-bf39-e3c8ac9ba764",
+      "company_id": "934d87c7-cace-482e-8cc0-f5d04b738c27",
+      "title": "ML Engineer",
+      "description": "ML Engineer position requiring expertise in modern technologies",
+      "job_type": "Full-Time",
+      "work_mode": "Remote",
+      "salary_range_min": 58799,
+      "salary_range_max": 84036,
+      "experience_required": "1-3 years",
+      "eligible_batches": [
+        2021,
+        2022,
+        2023,
+        2024
+      ],
+      "eligible_departments": [
+        "Computer Science",
+        "Software Engineering",
+        "Data Science"
+      ],
+      "eligible_cgpa_min": 3.3,
+      "status": "Open",
+      "application_deadline": "2025-12-12T21:46:25.923261",
+      "required_skills": [
+        {
+          "job_skill_id": "e5e6d000-3060-4f33-a5d0-12094ddbee67",
+          "j_id": "217ed074-77a2-4a80-bf39-e3c8ac9ba764",
+          "skill_master_id": "a238864a-4dbc-4dbc-af5f-874ec5dcadbb",
+          "skill_name": "Python",
+          "required_level": "Advanced",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "76067dc7-c58a-425d-86da-c38f95521b94",
+          "j_id": "217ed074-77a2-4a80-bf39-e3c8ac9ba764",
+          "skill_master_id": "e66601e1-cc65-4e29-a283-ff18cd778ea3",
+          "skill_name": "TensorFlow",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "e42b28b8-8f88-4c42-8140-b1101e90a8cb",
+          "j_id": "217ed074-77a2-4a80-bf39-e3c8ac9ba764",
+          "skill_master_id": "a4771d24-4e76-4fda-ae32-7d9b4aeb0883",
+          "skill_name": "Deep Learning",
+          "required_level": "Intermediate",
+          "is_mandatory": true,
+          "weight": 1.5
+        },
+        {
+          "job_skill_id": "6b7c5ade-d514-480b-ad2c-8ca5de0351c7",
+          "j_id": "217ed074-77a2-4a80-bf39-e3c8ac9ba764",
+          "skill_master_id": "81ee7efd-5551-4920-b8e6-a89d7e9dc5f4",
+          "skill_name": "Machine Learning",
+          "required_level": "Advanced",
+          "is_mandatory": false,
+          "weight": 1.0
+        }
+      ]
+    }
+  ]
+}
